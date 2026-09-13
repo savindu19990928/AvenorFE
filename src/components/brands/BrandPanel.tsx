@@ -1,0 +1,74 @@
+import React from 'react';
+import { CheckIcon } from 'lucide-react';
+import { ButtonLink } from '../ui/Button';
+import type { BrandInfo } from '../../data/content';
+
+interface BrandPanelProps {
+  brand: BrandInfo;
+  flipped?: boolean;
+  showBestFor?: boolean;
+}
+
+export function BrandPanel({ brand, flipped = false, showBestFor = false }: BrandPanelProps) {
+  return (
+    <article className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      <div className={flipped ? 'lg:order-2' : ''}>
+        <div className="overflow-hidden rounded-sm">
+          <img
+            src={brand.image}
+            alt={`${brand.name} — ${brand.tagline}`}
+            className="h-72 w-full object-cover sm:h-96 lg:h-[460px]" />
+          
+        </div>
+      </div>
+
+      <div className={flipped ? 'lg:order-1' : ''}>
+        <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-600">
+          {brand.focus}
+        </p>
+        <h3 className="mt-4 font-display text-3xl font-medium leading-tight tracking-tight text-navy-900 sm:text-4xl">
+          {brand.name}
+        </h3>
+        <p className="mt-2 font-display text-xl text-navy-700/70">{brand.tagline}</p>
+        <p className="mt-6 text-base leading-relaxed text-navy-700/80">
+          {brand.summary}
+        </p>
+
+        <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+          {brand.offerings.map((offering) =>
+          <li key={offering} className="flex items-start gap-2.5 text-[0.9375rem] text-navy-800">
+              <CheckIcon className="mt-1 h-4 w-4 shrink-0 text-gold-600" aria-hidden="true" />
+              <span>{offering}</span>
+            </li>
+          )}
+        </ul>
+
+        {showBestFor ?
+        <div className="mt-8 border-t border-navy-800/10 pt-6">
+            <h4 className="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-navy-700/60">
+              Best suited for
+            </h4>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {brand.bestFor.map((item) =>
+            <li
+              key={item}
+              className="rounded-sm border border-navy-800/15 px-3 py-1.5 text-[0.8125rem] text-navy-700">
+              
+                  {item}
+                </li>
+            )}
+            </ul>
+          </div> :
+        null}
+
+        <ButtonLink
+          to="/contact"
+          variant="outlineDark"
+          className="mt-9">
+          
+          {brand.reason === 'promo' ? 'Quote promotional order' : 'Quote wholesale order'}
+        </ButtonLink>
+      </div>
+    </article>);
+
+}
