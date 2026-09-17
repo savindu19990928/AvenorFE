@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { MenuIcon, PhoneIcon, XIcon } from 'lucide-react';
+import { MenuIcon, MessageCircleIcon, XIcon } from 'lucide-react';
 import { Logo } from './Logo';
 import { contactDetails, navLinks } from '../../data/content';
 
@@ -17,13 +17,15 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-cream/10 bg-navy-900">
       <div className="hidden border-b border-cream/10 lg:block">
         <div className="mx-auto flex max-w-container items-center justify-between px-6 py-2 text-[0.6875rem] uppercase tracking-[0.18em] text-cream/55">
-          <p>Custom promotional apparel &amp; wholesale manufacturing</p>
+          <p>Promotional apparel · Custom T-shirts · Retail collections</p>
           <a
-            href={contactDetails.phoneHref}
+            href={contactDetails.whatsappHref}
+            target="_blank"
+            rel="noreferrer"
             className="flex items-center gap-2 transition-colors duration-200 ease-brand hover:text-gold-300">
             
-            <PhoneIcon className="h-3.5 w-3.5" aria-hidden="true" />
-            {contactDetails.phone}
+            <MessageCircleIcon className="h-3.5 w-3.5" aria-hidden="true" />
+            WhatsApp {contactDetails.phone}
           </a>
         </div>
       </div>
@@ -40,9 +42,7 @@ export function Header() {
             className={({ isActive }) =>
             [
             'relative whitespace-nowrap px-4 py-2 text-[0.8125rem] font-medium uppercase tracking-[0.14em] transition-colors duration-200 ease-brand',
-            isActive ?
-            'text-gold-300' :
-            'text-cream/75 hover:text-cream'].
+            isActive ? 'text-gold-300' : 'text-cream/75 hover:text-cream'].
             join(' ')
             }>
             
@@ -67,7 +67,7 @@ export function Header() {
             to="/contact"
             className="hidden whitespace-nowrap rounded-sm bg-gold-400 px-5 py-3 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-navy-900 transition-colors duration-200 ease-brand hover:bg-gold-300 sm:inline-flex">
             
-            Request a quote
+            Contact Us
           </Link>
 
           <button
@@ -114,12 +114,15 @@ export function Header() {
                   {link.label}
                 </NavLink>
             )}
-              <Link
-              to="/contact"
-              className="mt-4 mb-2 inline-flex w-full items-center justify-center rounded-sm bg-gold-400 px-5 py-3.5 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-navy-900 sm:hidden">
+              <a
+              href={contactDetails.whatsappHref}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 mb-2 inline-flex w-full items-center justify-center gap-2 rounded-sm bg-gold-400 px-5 py-3.5 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-navy-900">
               
-                Request a quote
-              </Link>
+                <MessageCircleIcon className="h-4 w-4" aria-hidden="true" />
+                Chat on WhatsApp
+              </a>
             </nav>
           </motion.div> :
         null}

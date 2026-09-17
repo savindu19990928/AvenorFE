@@ -1,22 +1,30 @@
 import React from 'react';
 import { PageHero } from '../components/layout/PageHero';
 import { Reveal } from '../components/ui/Reveal';
+import { DirectorsSection } from '../components/about/DirectorsSection';
 import { CtaBanner } from '../components/home/CtaBanner';
-import { IMAGES, capabilities, mission, values, vision } from '../data/content';
+import {
+  IMAGES,
+  capabilities,
+  mission,
+  values,
+  vision,
+  whoWeAre } from
+'../data/content';
 import { getIcon } from '../utils/iconMap';
 
 const materials = [
 {
-  title: 'The machines',
-  body: 'High-precision Japanese sewing machines run our cutting and stitching lines. Consistent needle tension is what keeps seams straight and hems flat after dozens of washes — it is the difference customers feel first.'
-},
-{
   title: 'The yarn',
-  body: 'We buy the finest quality cotton yarn rather than the cheapest available lot. It costs more per kilo, and it is why our garments stay soft, breathable and dimensionally stable instead of going stiff and shrinking.'
+  body: 'We use the finest quality cotton yarn rather than the cheapest available lot. It costs more per kilo, and it is why our garments stay soft, breathable and dimensionally stable instead of going stiff and shrinking.'
 },
 {
   title: 'The inks',
   body: 'Premium Italian printing inks hold their density and colour after repeated washing. Fine line work and light-on-dark prints stay sharp, which matters when the print carries a brand mark.'
+},
+{
+  title: 'The finishing',
+  body: 'Stitching, sizing and shade are checked before anything is packed. Consistent finishing is what lets a customer reorder next season and receive the same garment they received last time.'
 }];
 
 
@@ -25,8 +33,8 @@ export function About() {
     <>
       <PageHero
         eyebrow="About Avenor Apparel"
-        title="A manufacturer built around one decision: quality first."
-        intro="Avenor Apparel (Pvt) Ltd is a garment manufacturer producing custom promotional and wholesale apparel. We operate two brands — Zevora Apparel and Gemora Apparel — on a single production floor and a single quality standard." />
+        title="Built around quality, consistency and creating clothing for different needs."
+        intro="Avenor Apparel PVT (LTD) brings together promotional apparel, custom T-shirts and ready-to-market fashion collections through three brands — Zevora Apparel, Gemora Clothing and Mahsa.Ts." />
       
 
       <section className="bg-cream py-20 lg:py-28">
@@ -36,24 +44,9 @@ export function About() {
               Who we are
             </h2>
             <div className="mt-6 space-y-5 text-base leading-relaxed text-navy-700/80">
-              <p>
-                We exist because too many bulk apparel orders arrive late, off-shade
-                or stitched badly — and the buyer only finds out when the boxes are
-                opened. Our answer was to control the things that actually decide
-                garment quality: the machinery, the yarn, the inks and the
-                inspection.
-              </p>
-              <p>
-                Today we manufacture for corporate teams, event organisers, sports
-                clubs and schools through Zevora Apparel, and supply retail shops,
-                boutiques and distributors through Gemora Apparel. Both brands draw
-                on the same production lines, the same materials and the same
-                inspection process.
-              </p>
-              <p>
-                Most of our work is repeat work. That only happens when the second
-                order matches the first, and arrives when we said it would.
-              </p>
+              {whoWeAre.map((paragraph) =>
+              <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+              )}
             </div>
 
             <dl className="mt-10 grid gap-x-8 gap-y-6 border-t border-navy-800/10 pt-8 sm:grid-cols-2">
@@ -72,8 +65,8 @@ export function About() {
 
           <div className="overflow-hidden rounded-sm">
             <img
-              src={IMAGES.machinery}
-              alt="Operator guiding fabric through a high-precision industrial sewing machine"
+              src={IMAGES.packing}
+              alt="Finished cotton garments being inspected and packed"
               className="h-80 w-full object-cover lg:h-[560px]" />
             
           </div>
@@ -129,7 +122,9 @@ export function About() {
         </div>
       </section>
 
-      <section className="bg-cream py-20 lg:py-28">
+      <DirectorsSection />
+
+      <section className="bg-white py-20 lg:py-28">
         <div className="mx-auto grid max-w-container items-start gap-14 px-6 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
           <div className="overflow-hidden rounded-sm lg:sticky lg:top-32">
             <img
@@ -163,7 +158,7 @@ export function About() {
 
       <CtaBanner
         title="Let's talk about your next order."
-        body="Whether it is 50 event t-shirts or a standing wholesale contract, we will quote it honestly and tell you exactly when it can ship." />
+        body="Whether it is custom apparel for your team, a budget-friendly promotional run or a retail collection for your shop, we will quote it honestly and tell you when it can ship." />
       
     </>);
 

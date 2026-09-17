@@ -15,8 +15,8 @@ export function QualitySection() {
           
           <div className="mt-10 overflow-hidden rounded-sm">
             <img
-              src={IMAGES.machinery}
-              alt="An industrial sewing machine stitching the hem of a cotton t-shirt"
+              src={IMAGES.embroidery}
+              alt="An embroidered emblem being stitched onto a cotton polo shirt"
               className="h-64 w-full object-cover lg:h-80" />
             
           </div>

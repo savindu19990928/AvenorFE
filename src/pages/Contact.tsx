@@ -8,9 +8,9 @@ export function Contact() {
   return (
     <>
       <PageHero
-        eyebrow="Contact"
-        title="Request a quotation."
-        intro="Tell us whether you need custom promotional apparel or wholesale supply, and we will reply with pricing and lead times within one working day." />
+        eyebrow="Contact Us"
+        title="Let's talk about your order."
+        intro="Tell us whether you need custom promotional apparel, a budget-friendly promotional run or retail collections for your shop — we will reply with pricing and lead times within one working day." />
       
 
       <section className="bg-cream py-20 lg:py-24">

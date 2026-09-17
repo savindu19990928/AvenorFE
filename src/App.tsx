@@ -11,11 +11,11 @@ import { Contact } from './pages/Contact';
 import { NotFound } from './pages/NotFound';
 
 const titles: Record<string, string> = {
-  '/': 'Avenor Apparel (Pvt) Ltd — Custom & Wholesale Apparel Manufacturing',
-  '/about': 'About — Avenor Apparel (Pvt) Ltd',
-  '/brands': 'Our Brands — Zevora Apparel & Gemora Apparel',
-  '/gallery': 'Gallery — Avenor Apparel (Pvt) Ltd',
-  '/contact': 'Request a Quotation — Avenor Apparel (Pvt) Ltd'
+  '/': 'Avenor Apparel PVT (LTD) — Promotional Apparel, Custom T-Shirts & Retail Collections',
+  '/about': 'About — Avenor Apparel PVT (LTD)',
+  '/brands': 'Our Brands — Zevora Apparel, Mahsa.Ts & Gemora Clothing',
+  '/gallery': 'Gallery — Avenor Apparel PVT (LTD)',
+  '/contact': 'Contact Us — Avenor Apparel PVT (LTD)'
 };
 
 function DocumentTitle() {

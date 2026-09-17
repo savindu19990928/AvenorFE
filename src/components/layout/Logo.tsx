@@ -22,11 +22,11 @@ export function Logo({ className = '', size = 'md' }: LogoProps) {
         className={`${markSize} shrink-0 object-contain`} />
       
       <span className="flex flex-col leading-none">
-        <span className="font-display text-[1.0625rem] sm:text-xl font-semibold uppercase tracking-[0.2em] text-gold-400 transition-colors duration-200 ease-brand group-hover:text-gold-300">
-          Avenor
+        <span className="font-brand text-[0.9375rem] sm:text-[1.0625rem] font-semibold uppercase tracking-[0.16em] text-gold-400 transition-colors duration-200 ease-brand group-hover:text-gold-300">
+          Avenor Apparel
         </span>
-        <span className="mt-1 text-[0.5625rem] font-medium uppercase tracking-[0.32em] text-cream/60">
-          Apparel Pvt Ltd
+        <span className="mt-1.5 font-brand text-[0.5625rem] font-medium uppercase tracking-[0.3em] text-cream/55">
+          PVT (LTD)
         </span>
       </span>
     </Link>);

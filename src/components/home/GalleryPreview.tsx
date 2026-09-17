@@ -12,7 +12,7 @@ export function GalleryPreview() {
   ).
   slice(0, 8);
 
-  if (status === 'error' || status === 'ready' && photos.length === 0) {
+  if (status === 'ready' && photos.length === 0) {
     return null;
   }
 
@@ -25,8 +25,8 @@ export function GalleryPreview() {
               Recent work
             </h2>
             <p className="mt-4 text-base leading-relaxed text-navy-700/75">
-              Orders we have produced for businesses, events, teams and retail
-              partners.
+              Orders we have produced for businesses, organisations, events and
+              retail partners.
             </p>
           </div>
           <Link

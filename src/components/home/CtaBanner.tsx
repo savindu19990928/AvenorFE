@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRightIcon, MailIcon, PhoneIcon } from 'lucide-react';
+import { ArrowRightIcon, MailIcon, MessageCircleIcon } from 'lucide-react';
 import { ButtonLink } from '../ui/Button';
 import { contactDetails } from '../../data/content';
 
@@ -24,16 +24,18 @@ export function CtaBanner({
 
         <div className="shrink-0">
           <ButtonLink to="/contact" variant="dark">
-            Request a quotation
+            Contact Us
             <ArrowRightIcon className="h-4 w-4" aria-hidden="true" />
           </ButtonLink>
           <div className="mt-6 space-y-2 text-sm font-medium">
             <a
-              href={contactDetails.phoneHref}
+              href={contactDetails.whatsappHref}
+              target="_blank"
+              rel="noreferrer"
               className="flex items-center gap-2 transition-colors duration-200 ease-brand hover:text-navy-700">
               
-              <PhoneIcon className="h-4 w-4" aria-hidden="true" />
-              {contactDetails.phone}
+              <MessageCircleIcon className="h-4 w-4" aria-hidden="true" />
+              WhatsApp {contactDetails.phone}
             </a>
             <a
               href={`mailto:${contactDetails.salesEmail}`}

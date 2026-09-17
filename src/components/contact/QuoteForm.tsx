@@ -8,13 +8,13 @@ import { contactDetails } from '../../data/content';
 const reasonOptions: {value: ContactReason;label: string;hint: string;}[] = [
 {
   value: 'promo',
-  label: 'Promotional apparel quotation',
-  hint: 'Custom branded t-shirts, uniforms, event and team wear (Zevora Apparel).'
+  label: 'Promotional / custom T-shirts',
+  hint: 'Custom branded T-shirts, event and team wear — Zevora Apparel, or Mahsa.Ts for a more affordable option.'
 },
 {
   value: 'wholesale',
-  label: 'Wholesale quotation',
-  hint: 'Bulk supply for shops, boutiques and distributors (Gemora Apparel).'
+  label: 'Retail collections / wholesale supply',
+  hint: 'Ready-to-market collections for shops, boutiques and distributors (Gemora Clothing).'
 },
 {
   value: 'other',
@@ -123,16 +123,18 @@ export function QuoteForm({ defaultReason = 'promo' }: QuoteFormProps) {
         
         <CheckCircle2Icon className="h-10 w-10 text-gold-600" aria-hidden="true" />
         <h3 className="mt-5 font-display text-3xl font-medium text-navy-900">
-          Request received
+          Message received
         </h3>
         <p className="mt-3 text-[0.9375rem] leading-relaxed text-navy-700/80">
-          Thank you. Our team will review your request and reply with a quotation
-          within one working day. If your deadline is sooner, call us on{' '}
+          Thank you. Our team will review your message and reply within one
+          working day. If your deadline is sooner, message us on{' '}
           <a
-            href={contactDetails.phoneHref}
+            href={contactDetails.whatsappHref}
+            target="_blank"
+            rel="noreferrer"
             className="font-medium text-navy-900 underline decoration-gold-500 underline-offset-4">
             
-            {contactDetails.phone}
+            WhatsApp {contactDetails.phone}
           </a>
           .
         </p>
@@ -141,7 +143,7 @@ export function QuoteForm({ defaultReason = 'promo' }: QuoteFormProps) {
           className="mt-8"
           onClick={() => setStatus('idle')}>
           
-          Send another request
+          Send another message
         </Button>
       </div>);
 
@@ -156,7 +158,7 @@ export function QuoteForm({ defaultReason = 'promo' }: QuoteFormProps) {
       className="rounded-sm border border-navy-800/10 bg-white p-8 shadow-lift sm:p-10">
       
       <h2 className="font-display text-3xl font-medium text-navy-900">
-        Request a quotation
+        Contact Us
       </h2>
       <p className="mt-3 text-[0.9375rem] leading-relaxed text-navy-700/75">
         Send us your details and we will come back to you with pricing and lead
@@ -314,7 +316,7 @@ export function QuoteForm({ defaultReason = 'promo' }: QuoteFormProps) {
 
         <>
             <SendIcon className="h-4 w-4" aria-hidden="true" />
-            Send request
+            Send message
           </>
         }
       </Button>

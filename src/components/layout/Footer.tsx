@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MailIcon, MapPinIcon, PhoneIcon } from 'lucide-react';
+import { MailIcon, MapPinIcon, MessageCircleIcon } from 'lucide-react';
 import { BRAND_LOGO_URL, brands, contactDetails, navLinks } from '../../data/content';
 
 export function Footer() {
@@ -14,18 +14,18 @@ export function Footer() {
             <div className="flex items-center gap-3">
               <img src={BRAND_LOGO_URL} alt="" className="h-11 w-11 object-contain" />
               <span className="flex flex-col leading-none">
-                <span className="font-display text-xl font-semibold uppercase tracking-[0.2em] text-gold-400">
-                  Avenor
+                <span className="font-brand text-[1.0625rem] font-semibold uppercase tracking-[0.16em] text-gold-400">
+                  Avenor Apparel
                 </span>
-                <span className="mt-1 text-[0.5625rem] font-medium uppercase tracking-[0.32em] text-cream/60">
-                  Apparel Pvt Ltd
+                <span className="mt-1.5 font-brand text-[0.5625rem] font-medium uppercase tracking-[0.3em] text-cream/55">
+                  PVT (LTD)
                 </span>
               </span>
             </div>
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-cream/65">
-              A garment manufacturer built around quality: Japanese sewing lines,
-              premium cotton yarn and Italian printing inks, delivered on time
-              through our Zevora and Gemora brands.
+              An apparel company built around quality, consistency and creating
+              clothing for different needs — bringing together promotional
+              apparel, custom T-shirts and ready-to-market fashion collections.
             </p>
           </div>
 
@@ -56,7 +56,7 @@ export function Footer() {
               <li key={brand.slug}>
                   <Link
                   to="/brands"
-                  className="block text-sm font-medium text-cream/85 transition-colors duration-200 ease-brand hover:text-gold-300">
+                  className="block font-brand text-sm font-semibold uppercase tracking-[0.08em] text-cream/85 transition-colors duration-200 ease-brand hover:text-gold-300">
                   
                     {brand.name}
                   </Link>
@@ -70,7 +70,7 @@ export function Footer() {
 
           <div>
             <h2 className="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-400">
-              Contact
+              Contact Us
             </h2>
             <ul className="mt-5 space-y-4 text-sm text-cream/70">
               <li className="flex gap-3">
@@ -78,12 +78,14 @@ export function Footer() {
                 <span>{contactDetails.address}</span>
               </li>
               <li className="flex gap-3">
-                <PhoneIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold-400/80" aria-hidden="true" />
+                <MessageCircleIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold-400/80" aria-hidden="true" />
                 <a
-                  href={contactDetails.phoneHref}
+                  href={contactDetails.whatsappHref}
+                  target="_blank"
+                  rel="noreferrer"
                   className="transition-colors duration-200 ease-brand hover:text-gold-300">
                   
-                  {contactDetails.phone}
+                  WhatsApp {contactDetails.phone}
                 </a>
               </li>
               <li className="flex gap-3">
@@ -106,7 +108,7 @@ export function Footer() {
             © {year} {contactDetails.companyName}. All rights reserved.
           </p>
           <p className="uppercase tracking-[0.18em]">
-            Zevora Apparel · Gemora Apparel
+            Zevora Apparel · Gemora Clothing · Mahsa.Ts
           </p>
         </div>
       </div>

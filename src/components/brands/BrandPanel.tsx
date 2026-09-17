@@ -1,6 +1,7 @@
 import React from 'react';
 import { CheckIcon } from 'lucide-react';
 import { ButtonLink } from '../ui/Button';
+import { BrandMark } from './BrandMark';
 import type { BrandInfo } from '../../data/content';
 
 interface BrandPanelProps {
@@ -23,14 +24,23 @@ export function BrandPanel({ brand, flipped = false, showBestFor = false }: Bran
       </div>
 
       <div className={flipped ? 'lg:order-1' : ''}>
-        <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-600">
+        <div className="flex items-center gap-4">
+          <BrandMark brand={brand} />
+          <div>
+            <h3 className="font-brand text-2xl font-semibold uppercase tracking-[0.08em] text-navy-900 sm:text-[1.75rem]">
+              {brand.name}
+            </h3>
+            <p className="mt-1 font-display text-lg text-navy-700/70">
+              {brand.tagline}
+            </p>
+          </div>
+        </div>
+
+        <p className="mt-6 text-[0.6875rem] font-semibold uppercase tracking-[0.2em] text-gold-600">
           {brand.focus}
         </p>
-        <h3 className="mt-4 font-display text-3xl font-medium leading-tight tracking-tight text-navy-900 sm:text-4xl">
-          {brand.name}
-        </h3>
-        <p className="mt-2 font-display text-xl text-navy-700/70">{brand.tagline}</p>
-        <p className="mt-6 text-base leading-relaxed text-navy-700/80">
+
+        <p className="mt-4 text-base leading-relaxed text-navy-700/80">
           {brand.summary}
         </p>
 
@@ -61,12 +71,8 @@ export function BrandPanel({ brand, flipped = false, showBestFor = false }: Bran
           </div> :
         null}
 
-        <ButtonLink
-          to="/contact"
-          variant="outlineDark"
-          className="mt-9">
-          
-          {brand.reason === 'promo' ? 'Quote promotional order' : 'Quote wholesale order'}
+        <ButtonLink to="/contact" variant="outlineDark" className="mt-9">
+          Contact Us
         </ButtonLink>
       </div>
     </article>);

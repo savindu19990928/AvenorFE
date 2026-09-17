@@ -18,7 +18,7 @@ export function NotFound() {
         <div className="mt-10 flex flex-wrap gap-4">
           <ButtonLink to="/">Back to home</ButtonLink>
           <ButtonLink to="/contact" variant="outlineLight">
-            Request a quote
+            Contact Us
           </ButtonLink>
         </div>
       </div>
