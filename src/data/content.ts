@@ -5,6 +5,10 @@ export const BRAND_LOGO_URL = "/logo.png";
 export const ZEVORA_LOGO_URL = "/logo1.png";
 
 
+/** Gemora Clothing brand logo (white crown mark, for dark backdrops). */
+export const GEMORA_LOGO_URL = "/ChatGPT_Image_Aug_11,_2026,_01_04_24_AM.png";
+
+
 export const IMAGES = {
   hero: "/1f54e79c-3940-4b32-a10c-c43f8a67ab43.jpg",
   zevora: "/2e0ffc32-51b2-436d-8824-59678a3e4241.jpg",
@@ -177,7 +181,7 @@ export const brands: BrandInfo[] = [
   tagline: 'Ready-to-market clothing collections',
   focus: 'Shops, boutiques & distributors',
   monogram: 'G',
-  logo: null,
+  logo: GEMORA_LOGO_URL,
   website: null,
   websiteLabel: null,
   image: IMAGES.gemora,
