@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArrowUpRightIcon } from 'lucide-react';
 import { PageHero } from '../components/layout/PageHero';
 import { BrandPanel } from '../components/brands/BrandPanel';
 import { BrandMark } from '../components/brands/BrandMark';
@@ -70,6 +71,17 @@ export function Brands() {
                 <p className="mt-1 text-xs leading-snug text-navy-700/65">
                   {brand.tagline}
                 </p>
+                {brand.website ?
+              <a
+                href={brand.website}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-1.5 inline-flex items-center gap-1 text-xs font-medium text-gold-600 transition-colors duration-200 ease-brand hover:text-navy-900">
+                
+                    {brand.websiteLabel}
+                    <ArrowUpRightIcon className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a> :
+              null}
               </div>
             </li>
           )}
@@ -99,7 +111,7 @@ export function Brands() {
           <div className="mt-12 overflow-x-auto">
             <table className="w-full min-w-[820px] border-collapse text-left">
               <caption className="sr-only">
-                Comparison of Zevora Apparel, Mahsa.Ts and Gemora Clothing
+                Comparison of Zevora Custom, Mahsa.Ts and Gemora Clothing
               </caption>
               <thead>
                 <tr className="border-b border-cream/20">

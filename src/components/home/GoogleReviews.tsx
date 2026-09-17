@@ -1,7 +1,10 @@
 import React from 'react';
 import { StarIcon } from 'lucide-react';
 import { Reveal } from '../ui/Reveal';
-import { googleReviews, reviewSummary } from '../../data/reviews';
+import { useApiCollection } from '../../hooks/useApiCollection';
+import { fetchReviews } from '../../utils/api';
+import type { Review } from '../../types/api';
+import { publishableValue } from '../../utils/values';
 
 function Stars({ rating }: {rating: number;}) {
   return (
@@ -23,6 +26,20 @@ function Stars({ rating }: {rating: number;}) {
 }
 
 export function GoogleReviews() {
+  const { items, status } = useApiCollection<Review>(fetchReviews);
+
+  const reviews = items.filter((review) => publishableValue(review.Description));
+
+  // No reviews published, or the service is unavailable — skip the section.
+  if (status === 'error' || status === 'ready' && reviews.length === 0) {
+    return null;
+  }
+
+  const average =
+  reviews.length > 0 ?
+  reviews.reduce((total, review) => total + (review.rate ?? 0), 0) / reviews.length :
+  0;
+
   return (
     <section className="bg-white py-20 lg:py-28">
       <div className="mx-auto max-w-container px-6">
@@ -35,39 +52,65 @@ export function GoogleReviews() {
               Reviews from businesses, organisations and retailers we produce for.
             </p>
           </div>
+          {status === 'ready' ?
           <div className="flex shrink-0 items-center gap-4 border-l-2 border-gold-400 pl-5">
-            <p className="font-display text-5xl leading-none text-navy-900">
-              {reviewSummary.rating.toFixed(1)}
-            </p>
-            <div>
-              <Stars rating={reviewSummary.rating} />
-              <p className="mt-1.5 text-xs uppercase tracking-[0.16em] text-navy-700/60">
-                Google Reviews
+              <p className="font-display text-5xl leading-none text-navy-900">
+                {average.toFixed(1)}
               </p>
-            </div>
-          </div>
+              <div>
+                <Stars rating={average} />
+                <p className="mt-1.5 text-xs uppercase tracking-[0.16em] text-navy-700/60">
+                  {reviews.length} Google {reviews.length === 1 ? 'review' : 'reviews'}
+                </p>
+              </div>
+            </div> :
+          null}
         </div>
 
-        <ul className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {googleReviews.map((review, index) =>
-          <Reveal key={review.id} delay={index * 0.05} className="h-full">
-              <li className="flex h-full flex-col border border-navy-800/10 p-6">
-                <Stars rating={review.rating} />
-                <p className="mt-4 text-[0.9375rem] leading-relaxed text-navy-700/85">
-                  “{review.text}”
-                </p>
-                <div className="mt-auto pt-6">
-                  <p className="text-sm font-semibold text-navy-900">
-                    {review.author}
-                  </p>
-                  <p className="mt-0.5 text-xs text-navy-700/60">
-                    {review.role} · {review.timeAgo}
-                  </p>
-                </div>
-              </li>
-            </Reveal>
+        {status === 'loading' ?
+        <div
+          className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4"
+          role="status"
+          aria-label="Loading reviews">
+          
+            {Array.from({ length: 4 }).map((_, index) =>
+          <div
+            key={index}
+            className="space-y-4 border border-navy-800/10 p-6"
+            aria-hidden="true">
+            
+                <div className="h-4 w-24 animate-pulse rounded-sm bg-navy-100" />
+                <div className="h-3 w-full animate-pulse rounded-sm bg-navy-100" />
+                <div className="h-3 w-5/6 animate-pulse rounded-sm bg-navy-100" />
+                <div className="h-3 w-2/3 animate-pulse rounded-sm bg-navy-100" />
+              </div>
           )}
-        </ul>
+          </div> :
+
+        <ul className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {reviews.map((review, index) => {
+            const brand = publishableValue(review.brand);
+            return (
+              <Reveal key={review.id} delay={index * 0.05} className="h-full">
+                  <li className="flex h-full flex-col border border-navy-800/10 p-6">
+                    <Stars rating={review.rate ?? 0} />
+                    <p className="mt-4 text-[0.9375rem] leading-relaxed text-navy-700/85">
+                      “{publishableValue(review.Description)}”
+                    </p>
+                    <div className="mt-auto pt-6">
+                      <p className="text-sm font-semibold text-navy-900">
+                        {review.name}
+                      </p>
+                      {brand ?
+                    <p className="mt-0.5 text-xs text-navy-700/60">{brand}</p> :
+                    null}
+                    </div>
+                  </li>
+                </Reveal>);
+
+          })}
+          </ul>
+        }
       </div>
     </section>);
 

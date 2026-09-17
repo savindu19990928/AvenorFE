@@ -1,5 +1,5 @@
 import React from 'react';
-import { CheckIcon } from 'lucide-react';
+import { ArrowUpRightIcon, CheckIcon } from 'lucide-react';
 import { ButtonLink } from '../ui/Button';
 import { BrandMark } from './BrandMark';
 import type { BrandInfo } from '../../data/content';
@@ -35,6 +35,18 @@ export function BrandPanel({ brand, flipped = false, showBestFor = false }: Bran
             </p>
           </div>
         </div>
+
+        {brand.website ?
+        <a
+          href={brand.website}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-5 inline-flex items-center gap-2 border-b border-gold-500/60 pb-0.5 text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-navy-900 transition-colors duration-200 ease-brand hover:border-gold-600 hover:text-gold-600">
+          
+            Visit {brand.websiteLabel}
+            <ArrowUpRightIcon className="h-4 w-4" aria-hidden="true" />
+          </a> :
+        null}
 
         <p className="mt-6 text-[0.6875rem] font-semibold uppercase tracking-[0.2em] text-gold-600">
           {brand.focus}

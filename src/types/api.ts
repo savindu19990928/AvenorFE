@@ -29,3 +29,30 @@ export interface ContactResponse extends ContactPayload {
 }
 
 export type FieldErrors = Partial<Record<keyof ContactPayload, string>>;
+
+/** GET /api/faq2/ */
+export interface Faq {
+  id: number;
+  question: string;
+  answer: string;
+  order: number;
+}
+
+/** GET /api/directors/ */
+export interface Director {
+  id: number;
+  name: string;
+  role: string;
+  email: string | null;
+  contact_number: string | null;
+  photo: string | null;
+}
+
+/** GET /api/reviews2/ — note the API returns `Description` with a capital D. */
+export interface Review {
+  id: number;
+  name: string;
+  rate: number;
+  Description: string | null;
+  brand: string | null;
+}

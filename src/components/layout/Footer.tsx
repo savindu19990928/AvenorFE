@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MailIcon, MapPinIcon, MessageCircleIcon } from 'lucide-react';
+import { ArrowUpRightIcon, MailIcon, MapPinIcon, MessageCircleIcon } from 'lucide-react';
 import { BRAND_LOGO_URL, brands, contactDetails, navLinks } from '../../data/content';
 
 export function Footer() {
@@ -63,6 +63,17 @@ export function Footer() {
                   <span className="mt-1 block text-xs text-cream/55">
                     {brand.tagline}
                   </span>
+                  {brand.website ?
+                <a
+                  href={brand.website}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-1.5 inline-flex items-center gap-1 text-xs text-gold-400 transition-colors duration-200 ease-brand hover:text-gold-300">
+                  
+                      {brand.websiteLabel}
+                      <ArrowUpRightIcon className="h-3 w-3" aria-hidden="true" />
+                    </a> :
+                null}
                 </li>
               )}
             </ul>
@@ -108,7 +119,7 @@ export function Footer() {
             © {year} {contactDetails.companyName}. All rights reserved.
           </p>
           <p className="uppercase tracking-[0.18em]">
-            Zevora Apparel · Gemora Clothing · Mahsa.Ts
+            Zevora Custom · Gemora Clothing · Mahsa.Ts
           </p>
         </div>
       </div>

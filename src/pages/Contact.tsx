@@ -2,7 +2,7 @@ import React from 'react';
 import { PageHero } from '../components/layout/PageHero';
 import { QuoteForm } from '../components/contact/QuoteForm';
 import { ContactDetails } from '../components/contact/ContactDetails';
-import { FaqList } from '../components/contact/FaqList';
+import { FaqSection } from '../components/contact/FaqSection';
 
 export function Contact() {
   return (
@@ -20,20 +20,7 @@ export function Contact() {
         </div>
       </section>
 
-      <section className="bg-white py-20 lg:py-24">
-        <div className="mx-auto grid max-w-container gap-12 px-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-          <div>
-            <h2 className="font-display text-3xl font-medium leading-[1.1] tracking-tight text-navy-900 sm:text-4xl">
-              Common questions
-            </h2>
-            <p className="mt-5 max-w-sm text-base leading-relaxed text-navy-700/75">
-              The details buyers ask about most often before placing a first
-              order.
-            </p>
-          </div>
-          <FaqList />
-        </div>
-      </section>
+      <FaqSection />
     </>);
 
 }

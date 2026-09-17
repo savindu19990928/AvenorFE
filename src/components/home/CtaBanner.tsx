@@ -38,11 +38,11 @@ export function CtaBanner({
               WhatsApp {contactDetails.phone}
             </a>
             <a
-              href={`mailto:${contactDetails.salesEmail}`}
+              href={`mailto:${contactDetails.email}`}
               className="flex items-center gap-2 transition-colors duration-200 ease-brand hover:text-navy-700">
               
               <MailIcon className="h-4 w-4" aria-hidden="true" />
-              {contactDetails.salesEmail}
+              {contactDetails.email}
             </a>
           </div>
         </div>

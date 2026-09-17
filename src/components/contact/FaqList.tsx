@@ -1,22 +1,26 @@
 import React, { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { PlusIcon } from 'lucide-react';
-import { faqs } from '../../data/content';
+import type { Faq } from '../../types/api';
 
-export function FaqList() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+interface FaqListProps {
+  faqs: Faq[];
+}
+
+export function FaqList({ faqs }: FaqListProps) {
+  const [openId, setOpenId] = useState<number | null>(faqs[0]?.id ?? null);
 
   return (
     <ul className="divide-y divide-navy-800/10 border-y border-navy-800/10">
-      {faqs.map((faq, index) => {
-        const isOpen = openIndex === index;
+      {faqs.map((faq) => {
+        const isOpen = openId === faq.id;
         return (
-          <li key={faq.question}>
+          <li key={faq.id}>
             <button
               type="button"
-              onClick={() => setOpenIndex(isOpen ? null : index)}
+              onClick={() => setOpenId(isOpen ? null : faq.id)}
               aria-expanded={isOpen}
-              aria-controls={`faq-panel-${index}`}
+              aria-controls={`faq-panel-${faq.id}`}
               className="flex w-full items-start justify-between gap-6 py-5 text-left">
               
               <span className="font-display text-xl font-medium text-navy-900">
@@ -33,7 +37,7 @@ export function FaqList() {
             <AnimatePresence initial={false}>
               {isOpen ?
               <motion.div
-                id={`faq-panel-${index}`}
+                id={`faq-panel-${faq.id}`}
                 initial={{ height: 0, opacity: 0 }}
                 animate={{ height: 'auto', opacity: 1 }}
                 exit={{ height: 0, opacity: 0 }}

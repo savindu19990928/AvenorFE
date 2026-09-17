@@ -1,11 +1,14 @@
 import type {
   ContactPayload,
   ContactResponse,
+  Director,
+  Faq,
   FieldErrors,
+  Review,
   Story } from
 '../types/api';
 
-export const API_BASE_URL = 'https://admin.avenorapparel.lk';
+export const API_BASE_URL = 'https://admin.zevoracustom.lk';
 
 export class ApiError extends Error {
   fieldErrors: FieldErrors;
@@ -21,12 +24,16 @@ function byOrder(a: number | undefined, b: number | undefined): number {
   return (a ?? 0) - (b ?? 0);
 }
 
-/** GET /api/stories/ — gallery albums, each with up to 10 photos. */
-export async function fetchStories(signal?: AbortSignal): Promise<Story[]> {
+/** Shared GET helper: returns a list, or throws an ApiError with a readable message. */
+async function getList<T>(
+path: string,
+label: string,
+signal?: AbortSignal)
+: Promise<T[]> {
   let response: Response;
 
   try {
-    response = await fetch(`${API_BASE_URL}/api/stories/`, {
+    response = await fetch(`${API_BASE_URL}${path}`, {
       method: 'GET',
       headers: { Accept: 'application/json' },
       signal
@@ -34,21 +41,28 @@ export async function fetchStories(signal?: AbortSignal): Promise<Story[]> {
   } catch (error) {
     if ((error as Error)?.name === 'AbortError') throw error;
     throw new ApiError(
-      'We could not reach the gallery service. Please check your connection and try again.'
+      `We could not reach the ${label} service. Please check your connection and try again.`
     );
   }
 
   if (!response.ok) {
-    throw new ApiError(`The gallery could not be loaded (error ${response.status}).`);
+    throw new ApiError(`The ${label} could not be loaded (error ${response.status}).`);
   }
 
   const data: unknown = await response.json();
 
   if (!Array.isArray(data)) {
-    throw new ApiError('The gallery service returned an unexpected response.');
+    throw new ApiError(`The ${label} service returned an unexpected response.`);
   }
 
-  return (data as Story[]).
+  return data as T[];
+}
+
+/** GET /api/stories2/ — gallery albums, each with up to 10 photos. */
+export async function fetchStories(signal?: AbortSignal): Promise<Story[]> {
+  const stories = await getList<Story>('/api/stories2/', 'gallery', signal);
+
+  return stories.
   slice().
   sort((a, b) => byOrder(a.story_order, b.story_order)).
   map((story) => ({
@@ -56,7 +70,24 @@ export async function fetchStories(signal?: AbortSignal): Promise<Story[]> {
     photos: (story.photos ?? []).
     slice().
     sort((a, b) => byOrder(a.order_number, b.order_number))
-  }));
+  })).
+  filter((story) => story.photos.length > 0);
+}
+
+/** GET /api/faq2/ — active questions and answers. */
+export async function fetchFaqs(signal?: AbortSignal): Promise<Faq[]> {
+  const faqs = await getList<Faq>('/api/faq2/', 'questions', signal);
+  return faqs.slice().sort((a, b) => byOrder(a.order, b.order));
+}
+
+/** GET /api/directors/ — directors and their contact details. */
+export async function fetchDirectors(signal?: AbortSignal): Promise<Director[]> {
+  return getList<Director>('/api/directors/', 'directors', signal);
+}
+
+/** GET /api/reviews2/ — Google reviews. */
+export async function fetchReviews(signal?: AbortSignal): Promise<Review[]> {
+  return getList<Review>('/api/reviews2/', 'reviews', signal);
 }
 
 const FIELD_KEYS: (keyof ContactPayload)[] = [
@@ -84,14 +115,14 @@ function extractFieldErrors(body: unknown): FieldErrors {
   return errors;
 }
 
-/** POST /api/contact/ — quotation requests and general inquiries. */
+/** POST /api/contact2/ — quotation requests and general inquiries. */
 export async function submitContactRequest(
 payload: ContactPayload)
 : Promise<ContactResponse> {
   let response: Response;
 
   try {
-    response = await fetch(`${API_BASE_URL}/api/contact/`, {
+    response = await fetch(`${API_BASE_URL}/api/contact2/`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

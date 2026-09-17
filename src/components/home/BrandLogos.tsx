@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRightIcon } from 'lucide-react';
+import { ArrowRightIcon, ArrowUpRightIcon } from 'lucide-react';
 import { BrandMark } from '../brands/BrandMark';
 import { brands } from '../../data/content';
 
@@ -32,6 +32,17 @@ export function BrandLogos() {
                 <p className="mt-1 text-xs leading-snug text-cream/55">
                   {brand.tagline}
                 </p>
+                {brand.website ?
+              <a
+                href={brand.website}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-gold-400 transition-colors duration-200 ease-brand hover:text-gold-300">
+                
+                    {brand.websiteLabel}
+                    <ArrowUpRightIcon className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a> :
+              null}
               </div>
             </li>
           )}

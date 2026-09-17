@@ -8,8 +8,8 @@ interface BrandMarkProps {
 }
 
 /**
- * Renders the brand logo once one is supplied, and a typographic monogram
- * lockup until then.
+ * Renders the brand logo once one is supplied, and a single-letter monogram
+ * until then.
  */
 export function BrandMark({ brand, tone = 'light', size = 'sm' }: BrandMarkProps) {
   const box = size === 'lg' ? 'h-20 w-20' : 'h-14 w-14';
@@ -17,11 +17,18 @@ export function BrandMark({ brand, tone = 'light', size = 'sm' }: BrandMarkProps
 
   if (brand.logo) {
     return (
-      <img
-        src={brand.logo}
-        alt={`${brand.name} logo`}
-        className={`${box} object-contain`} />);
-
+      <span
+        className={[
+        box,
+        'flex shrink-0 items-center justify-center rounded-sm border border-gold-400/30 bg-navy-900 p-2'].
+        join(' ')}>
+        
+        <img
+          src={brand.logo}
+          alt={`${brand.name} logo`}
+          className="h-full w-full object-contain" />
+        
+      </span>);
 
   }
 

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ImageIcon, InfoIcon, RefreshCwIcon } from 'lucide-react';
+import { ImageIcon, RefreshCwIcon } from 'lucide-react';
 import { PageHero } from '../components/layout/PageHero';
 import { StoryAlbum } from '../components/gallery/StoryAlbum';
 import { Lightbox } from '../components/gallery/Lightbox';
@@ -7,7 +7,7 @@ import { CtaBanner } from '../components/home/CtaBanner';
 import { useStories } from '../hooks/useStories';
 
 export function Gallery() {
-  const { stories, status, usingFallback, reload } = useStories();
+  const { stories, status, error, reload } = useStories();
   const [active, setActive] = useState<{storyIndex: number;photoIndex: number;} | null>(null);
 
   const activeStory = active ? stories[active.storyIndex] : null;
@@ -46,19 +46,19 @@ export function Gallery() {
             </div> :
           null}
 
-          {status === 'ready' && usingFallback ?
-          <div className="mb-12 flex flex-col gap-3 border border-navy-800/15 bg-white px-5 py-4 text-sm text-navy-700 sm:flex-row sm:items-center sm:justify-between">
-              <p className="flex items-start gap-3">
-                <InfoIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold-600" aria-hidden="true" />
-                <span>
-                  Our live gallery could not be reached, so sample work is shown
-                  below.
-                </span>
+          {status === 'error' ?
+          <div className="mx-auto max-w-xl rounded-sm border border-navy-800/10 bg-white p-10 text-center shadow-lift">
+              <ImageIcon className="mx-auto h-9 w-9 text-navy-300" aria-hidden="true" />
+              <h2 className="mt-5 font-display text-2xl font-medium text-navy-900">
+                The gallery could not be loaded
+              </h2>
+              <p className="mt-3 text-[0.9375rem] leading-relaxed text-navy-700/75">
+                {error ?? 'Please try again in a moment.'}
               </p>
               <button
               type="button"
               onClick={reload}
-              className="inline-flex shrink-0 items-center gap-2 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-navy-800 transition-colors duration-200 ease-brand hover:text-gold-600">
+              className="mt-6 inline-flex items-center gap-2 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-navy-800 transition-colors duration-200 ease-brand hover:text-gold-600">
               
                 <RefreshCwIcon className="h-4 w-4" aria-hidden="true" />
                 Try again
@@ -70,11 +70,11 @@ export function Gallery() {
           <div className="mx-auto max-w-xl rounded-sm border border-navy-800/10 bg-white p-10 text-center shadow-lift">
               <ImageIcon className="mx-auto h-9 w-9 text-navy-300" aria-hidden="true" />
               <h2 className="mt-5 font-display text-2xl font-medium text-navy-900">
-                Our gallery is being updated
+                Our gallery is empty
               </h2>
               <p className="mt-3 text-[0.9375rem] leading-relaxed text-navy-700/75">
-                New photographs of our work are on the way. In the meantime,
-                contact us and we will send samples of recent work directly.
+                We have not published any photographs of our work yet. Contact us
+                and we will send samples of recent orders directly.
               </p>
             </div> :
           null}

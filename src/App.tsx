@@ -13,7 +13,7 @@ import { NotFound } from './pages/NotFound';
 const titles: Record<string, string> = {
   '/': 'Avenor Apparel PVT (LTD) — Promotional Apparel, Custom T-Shirts & Retail Collections',
   '/about': 'About — Avenor Apparel PVT (LTD)',
-  '/brands': 'Our Brands — Zevora Apparel, Mahsa.Ts & Gemora Clothing',
+  '/brands': 'Our Brands — Zevora Custom, Mahsa.Ts & Gemora Clothing',
   '/gallery': 'Gallery — Avenor Apparel PVT (LTD)',
   '/contact': 'Contact Us — Avenor Apparel PVT (LTD)'
 };

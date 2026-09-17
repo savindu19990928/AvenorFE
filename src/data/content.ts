@@ -1,6 +1,10 @@
 export const BRAND_LOGO_URL = "/logo.png";
 
 
+/** Zevora Custom brand logo. */
+export const ZEVORA_LOGO_URL = "/logo1.png";
+
+
 export const IMAGES = {
   hero: "/1f54e79c-3940-4b32-a10c-c43f8a67ab43.jpg",
   zevora: "/2e0ffc32-51b2-436d-8824-59678a3e4241.jpg",
@@ -32,8 +36,8 @@ export const navLinks = [
 
 
 export const whoWeAre = [
-'Avenor Apparel PVT (LTD) is an apparel company built around quality, consistency and creating clothing for different needs. Through our three brands — Zevora Apparel, Gemora Clothing and Mahsa.Ts — we bring together promotional apparel, custom T-shirts and ready-to-market fashion collections.',
-'Zevora Apparel focuses on quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams. Mahsa.Ts offers a more accessible and budget-friendly option within the same category, making customised apparel available at competitive prices. Gemora Clothing focuses on developing clothing collections and supplying shops, boutiques and distributors with styles ready for the retail market.',
+'Avenor Apparel PVT (LTD) is an apparel company built around quality, consistency and creating clothing for different needs. Through our three brands — Zevora Custom, Gemora Clothing and Mahsa.Ts — we bring together promotional apparel, custom T-shirts and ready-to-market fashion collections.',
+'Zevora Custom focuses on quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams. Mahsa.Ts offers a more accessible and budget-friendly option within the same category, making customised apparel available at competitive prices. Gemora Clothing focuses on developing clothing collections and supplying shops, boutiques and distributors with styles ready for the retail market.',
 'Across every brand, our focus remains simple: creating reliable, well-made apparel with attention to quality, finishing and consistency.'];
 
 
@@ -101,6 +105,10 @@ export interface BrandInfo {
   monogram: string;
   /** Set once the brand logo file is supplied. */
   logo: string | null;
+  /** Public website for the brand, when it has its own. */
+  website: string | null;
+  /** Hostname shown as the link label. */
+  websiteLabel: string | null;
   image: string;
   summary: string;
   offerings: string[];
@@ -111,14 +119,16 @@ export interface BrandInfo {
 export const brands: BrandInfo[] = [
 {
   slug: 'zevora',
-  name: 'Zevora Apparel',
+  name: 'Zevora Custom',
   tagline: 'Promotional & custom-made T-shirts',
   focus: 'Businesses, organisations, events, schools & teams',
   monogram: 'Z',
-  logo: null,
+  logo: ZEVORA_LOGO_URL,
+  website: 'https://zevoracustom.lk',
+  websiteLabel: 'zevoracustom.lk',
   image: IMAGES.zevora,
   summary:
-  'Zevora Apparel focuses on quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams, with an emphasis on quality, clean finishing and dependable production.',
+  'Zevora Custom focuses on quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams, with an emphasis on quality, clean finishing and dependable production.',
   offerings: [
   'Custom-made round-neck and polo T-shirts',
   'Corporate and organisation apparel',
@@ -141,6 +151,8 @@ export const brands: BrandInfo[] = [
   focus: 'Quality customised apparel at competitive prices',
   monogram: 'M',
   logo: null,
+  website: null,
+  websiteLabel: null,
   image: IMAGES.mahsa,
   summary:
   'Mahsa.Ts offers a more accessible and budget-friendly option within the same category, making customised apparel available at competitive prices. You still get a quality promotional T-shirt — at a price that works for larger groups and tighter budgets.',
@@ -166,6 +178,8 @@ export const brands: BrandInfo[] = [
   focus: 'Shops, boutiques & distributors',
   monogram: 'G',
   logo: null,
+  website: null,
+  websiteLabel: null,
   image: IMAGES.gemora,
   summary:
   'Gemora Clothing focuses on creating and launching our own clothing collections for the retail market. We work with shops, boutiques and distributors, providing collections that are ready to be introduced to customers.',
@@ -187,7 +201,7 @@ export const brands: BrandInfo[] = [
 
 
 export const brandsIntro =
-'Zevora Apparel and Gemora Clothing represent two different sides of our apparel business, with Mahsa.Ts making customised apparel accessible at a more affordable price. Together they let us serve custom apparel needs and the growing retail fashion market.';
+'Zevora Custom and Gemora Clothing represent two different sides of our apparel business, with Mahsa.Ts making customised apparel accessible at a more affordable price. Together they let us serve custom apparel needs and the growing retail fashion market.';
 
 export const vision = {
   title: 'Our Vision',
@@ -196,7 +210,7 @@ export const vision = {
 
 export const mission = {
   title: 'Our Mission',
-  body: 'To create high-quality apparel through reliable production, thoughtful design and consistent attention to detail. Through Zevora Apparel, Gemora Clothing and Mahsa.Ts, we aim to serve diverse apparel needs, build lasting partnerships with businesses and retailers, and continuously expand our capabilities to meet both local and international demand.'
+  body: 'To create high-quality apparel through reliable production, thoughtful design and consistent attention to detail. Through Zevora Custom, Gemora Clothing and Mahsa.Ts, we aim to serve diverse apparel needs, build lasting partnerships with businesses and retailers, and continuously expand our capabilities to meet both local and international demand.'
 };
 
 export const values = [
@@ -224,50 +238,20 @@ export const capabilities = [
 { label: 'Markets served', value: 'Local & export' }];
 
 
-export const faqs = [
-{
-  question: 'Which brand should I order through?',
-  answer:
-  'Choose Zevora Apparel for custom promotional and team T-shirts, Mahsa.Ts when budget is the priority for the same category, and Gemora Clothing if you are a shop, boutique or distributor looking for retail-ready collections. If you are unsure, send one inquiry and we will route it to the right team.'
-},
-{
-  question: 'Can I see a sample before bulk production?',
-  answer:
-  'Yes. We produce a pre-production sample for approval on fabric, fit, colour and print placement before any bulk run begins.'
-},
-{
-  question: 'What artwork files do you need?',
-  answer:
-  'Vector files (AI, EPS, PDF or SVG) give the sharpest result. We can also work from high-resolution PNG files and will advise if artwork needs to be redrawn.'
-},
-{
-  question: 'How long does an order take?',
-  answer:
-  'Standard production is 10 to 14 days from sample approval. Express scheduling of 5 to 7 days is available for event and campaign deadlines.'
-},
-{
-  question: 'Do you deliver outside the city?',
-  answer:
-  'Yes. We arrange island-wide dispatch, and we handle export documentation and freight coordination for overseas clients.'
-}];
-
-
 /**
- * NOTE: phone, WhatsApp and email are placeholders — replace them with the
- * new contact number and email address once they are confirmed. The WhatsApp
- * link is generated from `whatsappNumber` (digits only, including country code).
+ * The WhatsApp link is generated from `whatsappNumber` (digits only,
+ * including country code).
  */
-const whatsappNumber = '94771234567';
+const whatsappNumber = '94713440147';
 
 export const contactDetails = {
   companyName: 'Avenor Apparel PVT (LTD)',
-  email: 'info@avenorapparel.lk',
-  salesEmail: 'sales@avenorapparel.lk',
-  phone: '+94 77 123 4567',
-  phoneHref: 'tel:+94771234567',
+  email: 'hello@avenorapparel.lk',
+  phone: '+94 71 344 0147',
+  phoneHref: 'tel:+94713440147',
   whatsappNumber,
   whatsappHref: `https://wa.me/${whatsappNumber}`,
-  address: 'No. 124, Industrial Estate, Colombo, Sri Lanka',
+  address: '16D Centre Road, Wadduwa, Sri Lanka',
   hours: [
   { days: 'Monday – Friday', time: '8.30 am – 5.30 pm' },
   { days: 'Saturday', time: '8.30 am – 1.00 pm' },

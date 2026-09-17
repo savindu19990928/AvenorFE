@@ -40,7 +40,7 @@ export function Hero() {
             className="mt-7 max-w-xl text-base leading-relaxed text-navy-100/80 sm:text-lg">
             
             Through our three brands —{' '}
-            <span className="text-cream">Zevora Apparel</span>,{' '}
+            <span className="text-cream">Zevora Custom</span>,{' '}
             <span className="text-cream">Gemora Clothing</span> and{' '}
             <span className="text-cream">Mahsa.Ts</span> — we bring together
             promotional apparel, custom T-shirts and ready-to-market fashion

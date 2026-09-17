@@ -12,7 +12,8 @@ export function GalleryPreview() {
   ).
   slice(0, 8);
 
-  if (status === 'ready' && photos.length === 0) {
+  // Recent work only appears when the gallery actually has photographs.
+  if (status === 'error' || status === 'ready' && photos.length === 0) {
     return null;
   }
 

@@ -45,14 +45,8 @@ export function ContactDetails() {
               Email
             </p>
             <a
-              href={`mailto:${contactDetails.salesEmail}`}
-              className="mt-1 block text-cream transition-colors duration-200 ease-brand hover:text-gold-300">
-              
-              {contactDetails.salesEmail}
-            </a>
-            <a
               href={`mailto:${contactDetails.email}`}
-              className="mt-1 block text-cream/70 transition-colors duration-200 ease-brand hover:text-gold-300">
+              className="mt-1 block text-cream transition-colors duration-200 ease-brand hover:text-gold-300">
               
               {contactDetails.email}
             </a>
