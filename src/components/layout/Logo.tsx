@@ -11,8 +11,8 @@ interface LogoProps {
 }
 
 export function Logo({ className = '', size = 'md' }: LogoProps) {
-  const markSize = size === 'sm' ? 'h-8 w-8' : 'h-10 w-10 sm:h-11 sm:w-11';
-  const wordmarkSize = size === 'sm' ? 'h-6' : 'h-7 sm:h-8';
+  const markSize = size === 'sm' ? 'h-10 w-10' : 'h-12 w-12 sm:h-14 sm:w-14';
+  const wordmarkSize = size === 'sm' ? 'h-8' : 'h-10 sm:h-12';
 
   return (
     <Link
@@ -28,7 +28,7 @@ export function Logo({ className = '', size = 'md' }: LogoProps) {
       <img
         src={WORDMARK_URL}
         alt=""
-        className={`${wordmarkSize} w-auto shrink-0 object-contain transition-opacity duration-200 ease-brand group-hover:opacity-80`} />
+        className={`${wordmarkSize} w-auto shrink-0 object-contain contrast-[1.18] saturate-[1.08] [image-rendering:-webkit-optimize-contrast] transition-opacity duration-200 ease-brand group-hover:opacity-80`} />
       
     </Link>);
 

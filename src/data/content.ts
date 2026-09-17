@@ -255,7 +255,7 @@ export const contactDetails = {
   phoneHref: 'tel:+94713440147',
   whatsappNumber,
   whatsappHref: `https://wa.me/${whatsappNumber}`,
-  address: '16D Centre Road, Wadduwa, Sri Lanka',
+  address: '16D, Center Road, Wadduwa, Sri Lanka',
   hours: [
   { days: 'Monday – Friday', time: '8.30 am – 5.30 pm' },
   { days: 'Saturday', time: '8.30 am – 1.00 pm' },
