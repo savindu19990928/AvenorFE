@@ -249,7 +249,7 @@ export const capabilities = [
 const whatsappNumber = '94713440147';
 
 export const contactDetails = {
-  companyName: 'Avenor Apparel PVT (LTD)',
+  companyName: 'Avenor Apparel (PVT) LTD',
   email: 'hello@avenorapparel.lk',
   phone: '+94 71 344 0147',
   phoneHref: 'tel:+94713440147',
