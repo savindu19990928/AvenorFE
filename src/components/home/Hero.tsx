@@ -17,7 +17,7 @@ export function Hero() {
             transition={{ duration: 0.28, ease }}
             className="font-brand text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-400">
             
-            Avenor Apparel PVT (LTD)
+            Avenor Apparel (PVT) LTD
           </motion.p>
 
           <motion.h1

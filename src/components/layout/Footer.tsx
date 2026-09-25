@@ -18,7 +18,7 @@ export function Footer() {
                   Avenor Apparel
                 </span>
                 <span className="mt-1.5 font-brand text-[0.5625rem] font-medium uppercase tracking-[0.3em] text-cream/55">
-                  PVT (LTD)
+                  (PVT) LTD
                 </span>
               </span>
             </div>

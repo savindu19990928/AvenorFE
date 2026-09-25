@@ -40,7 +40,7 @@ export const navLinks = [
 
 
 export const whoWeAre = [
-'Avenor Apparel PVT (LTD) is an apparel company built around quality, consistency and creating clothing for different needs. Through our three brands — Zevora Custom, Gemora Clothing and Mahsa.Ts — we bring together promotional apparel, custom T-shirts and ready-to-market fashion collections.',
+'Avenor Apparel (PVT) LTD is an apparel company built around quality, consistency and creating clothing for different needs. Through our three brands — Zevora Custom, Gemora Clothing and Mahsa.Ts — we bring together promotional apparel, custom T-shirts and ready-to-market fashion collections.',
 'Zevora Custom focuses on quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams. Mahsa.Ts offers a more accessible and budget-friendly option within the same category, making customised apparel available at competitive prices. Gemora Clothing focuses on developing clothing collections and supplying shops, boutiques and distributors with styles ready for the retail market.',
 'Across every brand, our focus remains simple: creating reliable, well-made apparel with attention to quality, finishing and consistency.'];
 
@@ -255,7 +255,7 @@ export const contactDetails = {
   phoneHref: 'tel:+94713440147',
   whatsappNumber,
   whatsappHref: `https://wa.me/${whatsappNumber}`,
-  address: '16D, Center Road, Wadduwa, Sri Lanka',
+  address: '16D Centre Road, Wadduwa, Sri Lanka',
   hours: [
   { days: 'Monday – Friday', time: '8.30 am – 5.30 pm' },
   { days: 'Saturday', time: '8.30 am – 1.00 pm' },
