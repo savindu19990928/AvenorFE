@@ -7,6 +7,8 @@ Allow: /
 # Explicitly allow Google crawlers full access to pages, images, and favicons
 User-agent: Googlebot
 Allow: /
+Allow: /sitemap.xml
+Allow: /sitemap-root.xml
 Allow: /favicon.ico
 Allow: /favicon-48x48.png
 Allow: /favicon-96x96.png
@@ -34,3 +36,5 @@ Allow: /
 # Sitemaps (both www and root domain)
 Sitemap: https://www.avenorapparel.lk/sitemap.xml
 Sitemap: https://avenorapparel.lk/sitemap.xml
+Sitemap: https://avenorapparel.lk/sitemap-root.xml
+
