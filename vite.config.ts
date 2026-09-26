@@ -8,7 +8,7 @@ export default defineConfig({
       'avenorapparel.lk',
       'www.avenorapparel.lk',
       '.avenorapparel.lk',
-      'gemorafe-727633019198.us-central1.run.app'
+      'avenorfe-727633019198.us-east1.run.app'
     ]
   },
   preview: {
@@ -18,7 +18,7 @@ export default defineConfig({
       'avenorapparel.lk',
       'www.avenorapparel.lk',
       '.avenorapparel.lk',
-      'gemorafe-727633019198.us-central1.run.app'
+      'avenorfe-727633019198.us-east1.run.app'
     ]
   }
 })
