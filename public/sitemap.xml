@@ -5,7 +5,7 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <!-- Home Page / Main Page -->
   <url>
-    <loc>https://www.avenorapparel.lk/</loc>
+    <loc>https://avenorapparel.lk/</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -13,7 +13,7 @@
 
   <!-- About Page -->
   <url>
-    <loc>https://www.avenorapparel.lk/about</loc>
+    <loc>https://avenorapparel.lk/about</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -21,7 +21,7 @@
 
   <!-- Brands Page -->
   <url>
-    <loc>https://www.avenorapparel.lk/brands</loc>
+    <loc>https://avenorapparel.lk/brands</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -29,7 +29,7 @@
 
   <!-- Gallery Page -->
   <url>
-    <loc>https://www.avenorapparel.lk/gallery</loc>
+    <loc>https://avenorapparel.lk/gallery</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -37,7 +37,7 @@
 
   <!-- Contact Us Page -->
   <url>
-    <loc>https://www.avenorapparel.lk/contact</loc>
+    <loc>https://avenorapparel.lk/contact</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
