@@ -32,73 +32,73 @@ export const IMAGES = {
 };
 
 export const navLinks = [
-{ label: 'Home', to: '/' },
-{ label: 'About', to: '/about' },
-{ label: 'Our Brands', to: '/brands' },
-{ label: 'Gallery', to: '/gallery' },
-{ label: 'Contact Us', to: '/contact' }];
+  { label: 'Home', to: '/' },
+  { label: 'About', to: '/about' },
+  { label: 'Our Brands', to: '/brands' },
+  { label: 'Gallery', to: '/gallery' },
+  { label: 'Contact Us', to: '/contact' }];
 
 
 export const whoWeAre = [
-'Avenor Apparel (PVT) LTD is an apparel company built around quality, consistency and creating clothing for different needs. Through our three brands — Zevora Custom, Gemora Clothing and Mahsa.Ts — we bring together promotional apparel, custom T-shirts and ready-to-market fashion collections.',
-'Zevora Custom focuses on quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams. Mahsa.Ts offers a more accessible and budget-friendly option within the same category, making customised apparel available at competitive prices. Gemora Clothing focuses on developing clothing collections and supplying shops, boutiques and distributors with styles ready for the retail market.',
-'Across every brand, our focus remains simple: creating reliable, well-made apparel with attention to quality, finishing and consistency.'];
+  'Avenor Apparel (PVT) LTD is an apparel company built around quality, consistency and creating clothing for different needs. Through our three brands — Zevora Custom, Gemora Clothing and Masha.Ts — we bring together promotional apparel, custom T-shirts and ready-to-market fashion collections.',
+  'Zevora Custom focuses on quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams. Masha.Ts offers a more accessible and budget-friendly option within the same category, making customised apparel available at competitive prices. Gemora Clothing focuses on developing clothing collections and supplying shops, boutiques and distributors with styles ready for the retail market.',
+  'Across every brand, our focus remains simple: creating reliable, well-made apparel with attention to quality, finishing and consistency.'];
 
 
 export const qualityCommitments = [
-{
-  icon: 'layers',
-  title: 'Premium Cotton Yarn',
-  body: 'We use the finest quality cotton yarn to create garments that are soft, comfortable, and built to last.'
-},
-{
-  icon: 'droplet',
-  title: 'Italian Printing Inks',
-  body: 'Our premium Italian inks produce vibrant, sharp, and long-lasting prints with excellent colour retention.'
-},
-{
-  icon: 'scissors',
-  title: 'Superior Craftsmanship',
-  body: 'Every garment is carefully produced and thoroughly inspected to meet the highest quality standards.'
-},
-{
-  icon: 'shield',
-  title: 'Consistent Finishing',
-  body: 'Stitching, sizing and shade are held to the same standard on every run, so a repeat order matches the first one.'
-},
-{
-  icon: 'truck',
-  title: 'Reliable Delivery',
-  body: 'We are committed to delivering every order on time, without compromising on quality.'
-},
-{
-  icon: 'headphones',
-  title: 'Customer-First Service',
-  body: 'From your first inquiry to final delivery, our team is dedicated to providing a smooth and professional experience.'
-}];
+  {
+    icon: 'layers',
+    title: 'Premium Cotton Yarn',
+    body: 'We use the finest quality cotton yarn to create garments that are soft, comfortable, and built to last.'
+  },
+  {
+    icon: 'droplet',
+    title: 'Italian Printing Inks',
+    body: 'Our premium Italian inks produce vibrant, sharp, and long-lasting prints with excellent colour retention.'
+  },
+  {
+    icon: 'scissors',
+    title: 'Superior Craftsmanship',
+    body: 'Every garment is carefully produced and thoroughly inspected to meet the highest quality standards.'
+  },
+  {
+    icon: 'shield',
+    title: 'Consistent Finishing',
+    body: 'Stitching, sizing and shade are held to the same standard on every run, so a repeat order matches the first one.'
+  },
+  {
+    icon: 'truck',
+    title: 'Reliable Delivery',
+    body: 'We are committed to delivering every order on time, without compromising on quality.'
+  },
+  {
+    icon: 'headphones',
+    title: 'Customer-First Service',
+    body: 'From your first inquiry to final delivery, our team is dedicated to providing a smooth and professional experience.'
+  }];
 
 
 export const whyChooseUs = [
-{
-  icon: 'shirt',
-  title: 'High-quality fabric',
-  body: 'Combed cotton and cotton blends selected for weight, feel and colour-fastness after repeated washes.'
-},
-{
-  icon: 'pen',
-  title: 'Premium printing',
-  body: 'Screen, DTG and embroidery finishes using Italian inks for sharp detail on light and dark garments alike.'
-},
-{
-  icon: 'wallet',
-  title: 'Affordable pricing',
-  body: 'Direct-from-factory rates, with Mahsa.Ts offering an even more budget-friendly route to quality promotional tees.'
-},
-{
-  icon: 'timer',
-  title: 'Fast turnaround',
-  body: 'Approved artwork moves straight into production, with express scheduling for event and campaign deadlines.'
-}];
+  {
+    icon: 'shirt',
+    title: 'High-quality fabric',
+    body: 'Combed cotton and cotton blends selected for weight, feel and colour-fastness after repeated washes.'
+  },
+  {
+    icon: 'pen',
+    title: 'Premium printing',
+    body: 'Screen, DTG and embroidery finishes using Italian inks for sharp detail on light and dark garments alike.'
+  },
+  {
+    icon: 'wallet',
+    title: 'Affordable pricing',
+    body: 'Direct-from-factory rates, with Masha.Ts offering an even more budget-friendly route to quality promotional tees.'
+  },
+  {
+    icon: 'timer',
+    title: 'Fast turnaround',
+    body: 'Approved artwork moves straight into production, with express scheduling for event and campaign deadlines.'
+  }];
 
 
 export interface BrandInfo {
@@ -121,91 +121,91 @@ export interface BrandInfo {
 }
 
 export const brands: BrandInfo[] = [
-{
-  slug: 'zevora',
-  name: 'Zevora Custom',
-  tagline: 'Promotional & custom-made T-shirts',
-  focus: 'Businesses, organisations, events, schools & teams',
-  monogram: 'Z',
-  logo: ZEVORA_LOGO_URL,
-  website: 'https://zevoracustom.lk',
-  websiteLabel: 'zevoracustom.lk',
-  image: IMAGES.zevora,
-  summary:
-  'Zevora Custom focuses on quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams, with an emphasis on quality, clean finishing and dependable production.',
-  offerings: [
-  'Custom-made round-neck and polo T-shirts',
-  'Corporate and organisation apparel',
-  'Event, campaign and sports team wear',
-  'School and university apparel',
-  'Screen printing, DTG and embroidery'],
+  {
+    slug: 'zevora',
+    name: 'Zevora Custom',
+    tagline: 'Promotional & custom-made T-shirts',
+    focus: 'Businesses, organisations, events, schools & teams',
+    monogram: 'Z',
+    logo: ZEVORA_LOGO_URL,
+    website: 'https://zevoracustom.lk',
+    websiteLabel: 'zevoracustom.lk',
+    image: IMAGES.zevora,
+    summary:
+      'Zevora Custom focuses on quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams, with an emphasis on quality, clean finishing and dependable production.',
+    offerings: [
+      'Custom-made round-neck and polo T-shirts',
+      'Corporate and organisation apparel',
+      'Event, campaign and sports team wear',
+      'School and university apparel',
+      'Screen printing, DTG and embroidery'],
 
-  bestFor: [
-  'Company branding and staff apparel',
-  'Conferences, launches and exhibitions',
-  'Sports meets and club kits',
-  'Schools, universities and societies'],
+    bestFor: [
+      'Company branding and staff apparel',
+      'Conferences, launches and exhibitions',
+      'Sports meets and club kits',
+      'Schools, universities and societies'],
 
-  reason: 'promo'
-},
-{
-  slug: 'mahsa',
-  name: 'Mahsa.Ts',
-  tagline: 'Affordable promotional T-shirts',
-  focus: 'Quality customised apparel at competitive prices',
-  monogram: 'M',
-  logo: null,
-  website: null,
-  websiteLabel: null,
-  image: IMAGES.mahsa,
-  summary:
-  'Mahsa.Ts offers a more accessible and budget-friendly option within the same category, making customised apparel available at competitive prices. You still get a quality promotional T-shirt — at a price that works for larger groups and tighter budgets.',
-  offerings: [
-  'Budget-friendly promotional T-shirts',
-  'Competitive pricing on larger quantities',
-  'Standard fabric and print options',
-  'Simple, fast customisation',
-  'Produced to the same finishing standard'],
+    reason: 'promo'
+  },
+  {
+    slug: 'mahsa',
+    name: 'Masha.Ts',
+    tagline: 'Affordable promotional T-shirts',
+    focus: 'Quality customised apparel at competitive prices',
+    monogram: 'M',
+    logo: null,
+    website: null,
+    websiteLabel: null,
+    image: IMAGES.mahsa,
+    summary:
+      'Masha.Ts offers a more accessible and budget-friendly option within the same category, making customised apparel available at competitive prices. You still get a quality promotional T-shirt — at a price that works for larger groups and tighter budgets.',
+    offerings: [
+      'Budget-friendly promotional T-shirts',
+      'Competitive pricing on larger quantities',
+      'Standard fabric and print options',
+      'Simple, fast customisation',
+      'Produced to the same finishing standard'],
 
-  bestFor: [
-  'Large groups on a fixed budget',
-  'Giveaways and mass campaigns',
-  'Volunteer and community events',
-  'Clubs, societies and fundraisers'],
+    bestFor: [
+      'Large groups on a fixed budget',
+      'Giveaways and mass campaigns',
+      'Volunteer and community events',
+      'Clubs, societies and fundraisers'],
 
-  reason: 'promo'
-},
-{
-  slug: 'gemora',
-  name: 'Gemora Clothing',
-  tagline: 'Ready-to-market clothing collections',
-  focus: 'Shops, boutiques & distributors',
-  monogram: 'G',
-  logo: GEMORA_LOGO_URL,
-  website: null,
-  websiteLabel: null,
-  image: IMAGES.gemora,
-  summary:
-  'Gemora Clothing focuses on creating and launching our own clothing collections for the retail market. We work with shops, boutiques and distributors, providing collections that are ready to be introduced to customers.',
-  offerings: [
-  'Our own seasonal clothing collections',
-  'Retail-ready styles for shops and boutiques',
-  'Supply for distributors and re-sellers',
-  'Consistent repeat production',
-  'Retail-ready folding and packing'],
+    reason: 'promo'
+  },
+  {
+    slug: 'gemora',
+    name: 'Gemora Clothing',
+    tagline: 'Ready-to-market clothing collections',
+    focus: 'Shops, boutiques & distributors',
+    monogram: 'G',
+    logo: GEMORA_LOGO_URL,
+    website: null,
+    websiteLabel: null,
+    image: IMAGES.gemora,
+    summary:
+      'Gemora Clothing focuses on creating and launching our own clothing collections for the retail market. We work with shops, boutiques and distributors, providing collections that are ready to be introduced to customers.',
+    offerings: [
+      'Our own seasonal clothing collections',
+      'Retail-ready styles for shops and boutiques',
+      'Supply for distributors and re-sellers',
+      'Consistent repeat production',
+      'Retail-ready folding and packing'],
 
-  bestFor: [
-  'Clothing retailers and boutiques',
-  'Distributors and re-sellers',
-  'Shops launching a new range',
-  'Own-label retail collections'],
+    bestFor: [
+      'Clothing retailers and boutiques',
+      'Distributors and re-sellers',
+      'Shops launching a new range',
+      'Own-label retail collections'],
 
-  reason: 'wholesale'
-}];
+    reason: 'wholesale'
+  }];
 
 
 export const brandsIntro =
-'Zevora Custom and Gemora Clothing represent two different sides of our apparel business, with Mahsa.Ts making customised apparel accessible at a more affordable price. Together they let us serve custom apparel needs and the growing retail fashion market.';
+  'Zevora Custom and Gemora Clothing represent two different sides of our apparel business, with Masha.Ts making customised apparel accessible at a more affordable price. Together they let us serve custom apparel needs and the growing retail fashion market.';
 
 export const vision = {
   title: 'Our Vision',
@@ -214,32 +214,32 @@ export const vision = {
 
 export const mission = {
   title: 'Our Mission',
-  body: 'To create high-quality apparel through reliable production, thoughtful design and consistent attention to detail. Through Zevora Custom, Gemora Clothing and Mahsa.Ts, we aim to serve diverse apparel needs, build lasting partnerships with businesses and retailers, and continuously expand our capabilities to meet both local and international demand.'
+  body: 'To create high-quality apparel through reliable production, thoughtful design and consistent attention to detail. Through Zevora Custom, Gemora Clothing and Masha.Ts, we aim to serve diverse apparel needs, build lasting partnerships with businesses and retailers, and continuously expand our capabilities to meet both local and international demand.'
 };
 
 export const values = [
-{
-  icon: 'shield',
-  title: 'Quality without compromise',
-  body: 'Quality is decided before production starts — in the yarn we buy, the inks we print with and the way each garment is finished.'
-},
-{
-  icon: 'handshake',
-  title: 'Lasting partnerships',
-  body: 'We build long-term relationships with businesses and retailers, planning our capacity so their next order runs as smoothly as the last.'
-},
-{
-  icon: 'target',
-  title: 'Consistency you can plan around',
-  body: 'The same fabric, the same shade, the same finishing — order after order, so what you received last time is what arrives next time.'
-}];
+  {
+    icon: 'shield',
+    title: 'Quality without compromise',
+    body: 'Quality is decided before production starts — in the yarn we buy, the inks we print with and the way each garment is finished.'
+  },
+  {
+    icon: 'handshake',
+    title: 'Lasting partnerships',
+    body: 'We build long-term relationships with businesses and retailers, planning our capacity so their next order runs as smoothly as the last.'
+  },
+  {
+    icon: 'target',
+    title: 'Consistency you can plan around',
+    body: 'The same fabric, the same shade, the same finishing — order after order, so what you received last time is what arrives next time.'
+  }];
 
 
 export const capabilities = [
-{ label: 'Brands under Avenor', value: 'Three' },
-{ label: 'Standard lead time', value: '10 – 14 days' },
-{ label: 'Express lead time', value: '5 – 7 days' },
-{ label: 'Markets served', value: 'Local & export' }];
+  { label: 'Brands under Avenor', value: 'Three' },
+  { label: 'Standard lead time', value: '10 – 14 days' },
+  { label: 'Express lead time', value: '5 – 7 days' },
+  { label: 'Markets served', value: 'Local & export' }];
 
 
 /**
@@ -257,8 +257,8 @@ export const contactDetails = {
   whatsappHref: `https://wa.me/${whatsappNumber}`,
   address: '16D Centre Road, Wadduwa, Sri Lanka',
   hours: [
-  { days: 'Monday – Friday', time: '8.30 am – 5.30 pm' },
-  { days: 'Saturday', time: '8.30 am – 1.00 pm' },
-  { days: 'Sunday & public holidays', time: 'Closed' }]
+    { days: 'Monday – Friday', time: '8.30 am – 5.30 pm' },
+    { days: 'Saturday', time: '8.30 am – 1.00 pm' },
+    { days: 'Sunday & public holidays', time: 'Closed' }]
 
 };
