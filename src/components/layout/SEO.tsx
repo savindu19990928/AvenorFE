@@ -28,7 +28,7 @@ const pageMetadataMap: Record<string, PageMetadata> = {
   '/': {
     title: 'Avenor Apparel (PVT) LTD — Promotional Apparel, Custom T-Shirts & Retail Collections',
     description:
-      'Avenor Apparel (PVT) LTD is a premier Sri Lankan garment manufacturer specializing in promotional clothing, custom T-shirts, and ready-to-market retail fashion collections through Zevora Custom, Gemora Clothing, and Mahsa.Ts.'
+      'Avenor Apparel (PVT) LTD is a premier Sri Lankan garment manufacturer specializing in promotional clothing, custom T-shirts, and ready-to-market retail fashion collections through Zevora Custom, Gemora Clothing, and Masha.Ts.'
   },
   '/about': {
     title: 'About Us — Avenor Apparel (PVT) LTD | Garment Manufacturer Sri Lanka',
@@ -36,9 +36,9 @@ const pageMetadataMap: Record<string, PageMetadata> = {
       'Learn about Avenor Apparel (PVT) LTD: our garment manufacturing facilities, quality cotton yarns, Italian printing inks, strict QC, and leadership team in Wadduwa, Sri Lanka.'
   },
   '/brands': {
-    title: 'Our Brands — Zevora Custom, Gemora Clothing & Mahsa.Ts | Avenor Apparel',
+    title: 'Our Brands — Zevora Custom, Gemora Clothing & Masha.Ts | Avenor Apparel',
     description:
-      'Explore our three specialized apparel brands: Zevora Custom for premium promotional T-shirts, Mahsa.Ts for high-volume budget campaigns, and Gemora Clothing for retail fashion collections.'
+      'Explore our three specialized apparel brands: Zevora Custom for premium promotional T-shirts, Masha.Ts for high-volume budget campaigns, and Gemora Clothing for retail fashion collections.'
   },
   '/gallery': {
     title: 'Production Gallery — Finished Garments & Factory Floor | Avenor Apparel',

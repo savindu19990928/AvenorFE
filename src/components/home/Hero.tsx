@@ -42,7 +42,7 @@ export function Hero() {
             Through our three brands —{' '}
             <span className="text-cream">Zevora Custom</span>,{' '}
             <span className="text-cream">Gemora Clothing</span> and{' '}
-            <span className="text-cream">Mahsa.Ts</span> — we bring together
+            <span className="text-cream">Masha.Ts</span> — we bring together
             promotional apparel, custom T-shirts and ready-to-market fashion
             collections.
           </motion.p>

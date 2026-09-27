@@ -13,7 +13,7 @@ export const IMAGES = {
   hero: "/1f54e79c-3940-4b32-a10c-c43f8a67ab43.jpg",
   zevora: "/2e0ffc32-51b2-436d-8824-59678a3e4241.jpg",
 
-  mahsa: "/930d3ba2-7f62-4dfe-adb9-3f3676bf3931.jpg",
+  masha: "/930d3ba2-7f62-4dfe-adb9-3f3676bf3931.jpg",
 
   gemora: "/2dabacb4-8073-4bfb-a938-16d387d71b92.jpg",
 
@@ -149,7 +149,7 @@ export const brands: BrandInfo[] = [
     reason: 'promo'
   },
   {
-    slug: 'mahsa',
+    slug: 'masha',
     name: 'Masha.Ts',
     tagline: 'Affordable promotional T-shirts',
     focus: 'Quality customised apparel at competitive prices',
@@ -157,7 +157,7 @@ export const brands: BrandInfo[] = [
     logo: null,
     website: null,
     websiteLabel: null,
-    image: IMAGES.mahsa,
+    image: IMAGES.masha,
     summary:
       'Masha.Ts offers a more accessible and budget-friendly option within the same category, making customised apparel available at competitive prices. You still get a quality promotional T-shirt — at a price that works for larger groups and tighter budgets.',
     offerings: [

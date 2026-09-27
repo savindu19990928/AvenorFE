@@ -111,7 +111,7 @@ export function Brands() {
           <div className="mt-12 overflow-x-auto">
             <table className="w-full min-w-[820px] border-collapse text-left">
               <caption className="sr-only">
-                Comparison of Zevora Custom, Mahsa.Ts and Gemora Clothing
+                Comparison of Zevora Custom, Masha.Ts and Gemora Clothing
               </caption>
               <thead>
                 <tr className="border-b border-cream/20">

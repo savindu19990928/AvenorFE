@@ -34,7 +34,7 @@ export function About() {
       <PageHero
         eyebrow="About Avenor Apparel"
         title="Built around quality, consistency and creating clothing for different needs."
-        intro="Avenor Apparel (PVT) LTD brings together promotional apparel, custom T-shirts and ready-to-market fashion collections through three brands — Zevora Custom, Gemora Clothing and Mahsa.Ts." />
+        intro="Avenor Apparel (PVT) LTD brings together promotional apparel, custom T-shirts and ready-to-market fashion collections through three brands — Zevora Custom, Gemora Clothing and Masha.Ts." />
       
 
       <section className="bg-cream py-20 lg:py-28">

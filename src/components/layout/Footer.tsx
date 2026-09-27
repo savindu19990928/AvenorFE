@@ -119,7 +119,7 @@ export function Footer() {
             © {year} {contactDetails.companyName}. All rights reserved.
           </p>
           <p className="uppercase tracking-[0.18em]">
-            Zevora Custom · Gemora Clothing · Mahsa.Ts
+            Zevora Custom · Gemora Clothing · Masha.Ts
           </p>
         </div>
       </div>

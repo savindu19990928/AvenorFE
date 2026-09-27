@@ -9,7 +9,7 @@ const reasonOptions: {value: ContactReason;label: string;hint: string;}[] = [
 {
   value: 'promo',
   label: 'Promotional / custom T-shirts',
-  hint: 'Custom branded T-shirts, event and team wear — Zevora Custom, or Mahsa.Ts for a more affordable option.'
+  hint: 'Custom branded T-shirts, event and team wear — Zevora Custom, or Masha.Ts for a more affordable option.'
 },
 {
   value: 'wholesale',
