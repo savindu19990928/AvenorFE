@@ -4,7 +4,7 @@
 User-agent: *
 Allow: /
 
-# Explicitly allow Google crawlers full access to pages, images, and favicons
+# Explicitly allow Google crawlers full access to pages, images, brand logos, and favicons
 User-agent: Googlebot
 Allow: /
 Allow: /sitemap.xml
@@ -17,6 +17,7 @@ Allow: /favicon-512x512.png
 Allow: /apple-touch-icon.png
 Allow: /site.webmanifest
 Allow: /logo.png
+Allow: /logo1.png
 Allow: /og-image.png
 
 User-agent: Googlebot-Image
@@ -28,6 +29,7 @@ Allow: /favicon-192x192.png
 Allow: /favicon-512x512.png
 Allow: /apple-touch-icon.png
 Allow: /logo.png
+Allow: /logo1.png
 Allow: /og-image.png
 
 User-agent: Bingbot
@@ -37,4 +39,3 @@ Allow: /
 Sitemap: https://www.avenorapparel.lk/sitemap.xml
 Sitemap: https://avenorapparel.lk/sitemap.xml
 Sitemap: https://avenorapparel.lk/sitemap-root.xml
-

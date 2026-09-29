@@ -19,14 +19,14 @@
   <!-- Canonical URL (Home as main page) -->
   <link rel="canonical" href="https://www.avenorapparel.lk/" />
 
-  <!-- Google Search & Browser Favicons (Transparent background for browser tabs, 48px square for Google search) -->
-  <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <!-- Google Search Favicon & Browser Icons (Google requires square multiple of 48px: 48x48, 96x96, 192x192) -->
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512x512.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16" />
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
@@ -39,6 +39,12 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="format-detection" content="telephone=no" />
+
+  <!-- Google Search Microdata & Brand Logo Signals -->
+  <meta itemprop="name" content="Avenor Apparel (PVT) LTD" />
+  <meta itemprop="image" content="https://www.avenorapparel.lk/logo.png" />
+  <meta itemprop="logo" content="https://www.avenorapparel.lk/logo.png" />
+  <meta property="og:logo" content="https://www.avenorapparel.lk/logo.png" />
 
   <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
   <meta property="og:type" content="website" />
@@ -67,7 +73,7 @@
   <meta name="geo.position" content="6.6667;79.9333" />
   <meta name="ICBM" content="6.6667, 79.9333" />
 
-  <!-- Google Structured Data (JSON-LD): WebSite Schema for Site Name & Home Page Authority -->
+  <!-- Google Structured Data (JSON-LD): WebSite Schema with Publisher Reference -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -76,6 +82,9 @@
     "name": "Avenor Apparel",
     "alternateName": ["Avenor Apparel (PVT) LTD", "Avenor"],
     "url": "https://www.avenorapparel.lk/",
+    "publisher": {
+      "@id": "https://www.avenorapparel.lk/#organization"
+    },
     "sameAs": [
       "https://avenorapparel.lk/",
       "https://www.avenorapparel.lk/"
@@ -84,21 +93,34 @@
   }
   </script>
 
-  <!-- Google Structured Data (JSON-LD): Organization & Clothing Manufacturer / Business -->
+  <!-- Google Structured Data (JSON-LD): Organization & Manufacturer with Logo ImageObject -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": ["ClothingStore", "Organization"],
+    "@type": ["Organization", "ClothingStore"],
     "@id": "https://www.avenorapparel.lk/#organization",
     "name": "Avenor Apparel (PVT) LTD",
-    "alternateName": "Avenor Apparel",
+    "alternateName": ["Avenor Apparel", "Avenor"],
     "url": "https://www.avenorapparel.lk/",
     "sameAs": [
       "https://avenorapparel.lk/",
       "https://www.avenorapparel.lk/"
     ],
-    "logo": "https://www.avenorapparel.lk/logo.png",
-    "image": "https://www.avenorapparel.lk/og-image.png",
+    "logo": {
+      "@type": "ImageObject",
+      "@id": "https://www.avenorapparel.lk/#logo",
+      "url": "https://www.avenorapparel.lk/logo.png",
+      "contentUrl": "https://www.avenorapparel.lk/logo.png",
+      "caption": "Avenor Apparel (PVT) LTD Official Logo",
+      "inLanguage": "en",
+      "width": 1078,
+      "height": 1005
+    },
+    "image": [
+      "https://www.avenorapparel.lk/logo.png",
+      "https://www.avenorapparel.lk/og-image.png",
+      "https://www.avenorapparel.lk/favicon-512x512.png"
+    ],
     "description": "Avenor Apparel (PVT) LTD is an apparel company built around quality, consistency and creating clothing for different needs. Through our three brands — Zevora Custom, Gemora Clothing and Masha.Ts — we bring together promotional apparel, custom T-shirts and ready-to-market fashion collections.",
     "telephone": "+94 71 344 0147",
     "email": "hello@avenorapparel.lk",
@@ -133,11 +155,13 @@
       {
         "@type": "Brand",
         "name": "Zevora Custom",
+        "logo": "https://www.avenorapparel.lk/logo1.png",
         "description": "Quality promotional and custom-made T-shirts for businesses, organisations, events, schools and teams."
       },
       {
         "@type": "Brand",
         "name": "Gemora Clothing",
+        "logo": "https://www.avenorapparel.lk/ChatGPT_Image_Aug_11,_2026,_01_04_24_AM.png",
         "description": "Ready-to-market clothing collections and supply for shops, boutiques and distributors."
       },
       {

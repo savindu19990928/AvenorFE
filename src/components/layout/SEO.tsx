@@ -52,7 +52,7 @@ const pageMetadataMap: Record<string, PageMetadata> = {
   }
 };
 
-function updateMeta(attr: 'name' | 'property', attrValue: string, content: string) {
+function updateMeta(attr: 'name' | 'property' | 'itemprop', attrValue: string, content: string) {
   let element = document.querySelector(`meta[${attr}="${attrValue}"]`);
   if (!element) {
     element = document.createElement('meta');
@@ -101,6 +101,11 @@ export function SEO() {
     updateMeta('property', 'og:url', canonical);
     updateMeta('property', 'og:image', `${baseUrl}/og-image.png`);
     updateMeta('property', 'og:image:secure_url', `${baseUrl}/og-image.png`);
+    updateMeta('property', 'og:logo', `${baseUrl}/logo.png`);
+
+    // Update Brand / Logo Microdata signals
+    updateMeta('itemprop', 'logo', `${baseUrl}/logo.png`);
+    updateMeta('itemprop', 'image', `${baseUrl}/logo.png`);
 
     // Update Twitter Cards
     updateMeta('name', 'twitter:title', meta.title);

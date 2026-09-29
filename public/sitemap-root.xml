@@ -1,42 +1,134 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+        http://www.google.com/schemas/sitemap-image/1.1
+        http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+
   <!-- Home Page / Main Page -->
   <url>
     <loc>https://avenorapparel.lk/</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-09-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/logo.png</image:loc>
+      <image:title>Avenor Apparel Logo</image:title>
+      <image:caption>Official logo of Avenor Apparel (PVT) LTD — Promotional Apparel and Custom T-Shirt Manufacturer</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/favicon-512x512.png</image:loc>
+      <image:title>Avenor Apparel Brand Icon</image:title>
+      <image:caption>Official high-resolution favicon and site icon for Avenor Apparel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/og-image.png</image:loc>
+      <image:title>Avenor Apparel Garment Manufacturing</image:title>
+      <image:caption>Quality promotional clothing, custom T-shirts, and ready-to-market fashion collections in Sri Lanka</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/1f54e79c-3940-4b32-a10c-c43f8a67ab43.jpg</image:loc>
+      <image:title>Avenor Apparel Production</image:title>
+      <image:caption>Garment manufacturing and custom apparel production</image:caption>
+    </image:image>
   </url>
 
   <!-- About Page -->
   <url>
     <loc>https://avenorapparel.lk/about</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/logo.png</image:loc>
+      <image:title>Avenor Apparel Logo</image:title>
+      <image:caption>Avenor Apparel (PVT) LTD Wadduwa Sri Lanka</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/0a29e336-0062-4446-8ebe-29205bfacc2f.jpg</image:loc>
+      <image:title>Avenor Apparel Facility and Warehouse</image:title>
+      <image:caption>State-of-the-art apparel manufacturing facility in Wadduwa, Sri Lanka</image:caption>
+    </image:image>
   </url>
 
   <!-- Brands Page -->
   <url>
     <loc>https://avenorapparel.lk/brands</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/logo.png</image:loc>
+      <image:title>Avenor Apparel Corporate Logo</image:title>
+      <image:caption>Parent brand of Zevora Custom, Gemora Clothing, and Masha.Ts</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/logo1.png</image:loc>
+      <image:title>Zevora Custom Brand Logo</image:title>
+      <image:caption>Zevora Custom — Premium promotional and custom-made T-shirts</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/2e0ffc32-51b2-436d-8824-59678a3e4241.jpg</image:loc>
+      <image:title>Zevora Custom T-Shirts</image:title>
+      <image:caption>Custom printed and embroidered T-shirts for businesses and organisations</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/930d3ba2-7f62-4dfe-adb9-3f3676bf3931.jpg</image:loc>
+      <image:title>Masha.Ts Affordable Custom Apparel</image:title>
+      <image:caption>Budget-friendly promotional apparel and custom T-shirts</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/2dabacb4-8073-4bfb-a938-16d387d71b92.jpg</image:loc>
+      <image:title>Gemora Clothing Retail Collections</image:title>
+      <image:caption>Ready-to-market fashion collections and supply for retail shops and boutiques</image:caption>
+    </image:image>
   </url>
 
   <!-- Gallery Page -->
   <url>
     <loc>https://avenorapparel.lk/gallery</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-09-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/377cafd1-033f-4ebd-baaf-75795e2048c2.jpg</image:loc>
+      <image:title>Screen Printing Operations</image:title>
+      <image:caption>Precision screen printing with premium Italian inks at Avenor Apparel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/9d516f53-c3cd-452e-88c5-ee40254b2abe.jpg</image:loc>
+      <image:title>Garment Stitching Lines</image:title>
+      <image:caption>Dedicated stitching and assembly lines for high quality apparel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/64cc799a-fa42-424f-8043-1bba3b1ebf41.jpg</image:loc>
+      <image:title>Embroidery Unit</image:title>
+      <image:caption>Precision computerized embroidery for logos and custom designs</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/204a47f0-c4db-4e7b-8df8-1db40950746a.jpg</image:loc>
+      <image:title>Custom Teamwear and Uniforms</image:title>
+      <image:caption>Tailored sports, school and corporate teamwear collections</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/b0c13436-b378-4897-8a29-69bfd33c9e12.jpg</image:loc>
+      <image:title>Finishing and Packaging</image:title>
+      <image:caption>Comprehensive quality control and retail packaging</image:caption>
+    </image:image>
   </url>
 
   <!-- Contact Us Page -->
   <url>
     <loc>https://avenorapparel.lk/contact</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.avenorapparel.lk/logo.png</image:loc>
+      <image:title>Avenor Apparel Contact and Quote Inquiries</image:title>
+      <image:caption>Contact Avenor Apparel (PVT) LTD for custom manufacturing quotes</image:caption>
+    </image:image>
   </url>
 </urlset>
