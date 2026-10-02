@@ -1,0 +1,65 @@
+# Avenor Apparel (PVT) LTD — Full Technical & Operational Knowledge Base
+
+> Comprehensive technical specifications, fabric GSM options, Italian screen printing details, brand portfolios, and ordering guidelines for Avenor Apparel (PVT) LTD.
+
+## Company Overview
+- **Legal Entity**: Avenor Apparel (PVT) LTD
+- **Industry**: Apparel Manufacturing, Garment Export, Custom Clothing Production
+- **Factory & Head Office**: 16D Centre Road, Wadduwa 12560, Western Province, Sri Lanka
+- **Geographic Coordinates**: 6.6667° N, 79.9333° E
+- **Website**: https://www.avenorapparel.lk/
+- **Contact Email**: hello@avenorapparel.lk
+- **Direct Phone & WhatsApp**: +94 71 344 0147
+- **Operating Hours**: Monday – Friday: 08:30 – 17:30 (GMT+5:30) | Saturday: 08:30 – 13:00
+
+## Brand Architecture & Market Segments
+
+### 1. Zevora Custom
+- **Focus**: Premium Promotional Apparel & Corporate Uniforms
+- **Target Audience**: Corporate enterprises, tech firms, sports clubs, international schools, university batches, and premium event organizers.
+- **Key Products**: High-density screen printed crewnecks, collar polo shirts with embroidery, heavy-weight cotton hoodies, branded tote bags.
+- **Fabric Standards**: 100% combed cotton, 180–220 GSM single jersey, 220–260 GSM honeycomb pique for polo shirts. Pre-shrunk and biopolished.
+
+### 2. Gemora Clothing
+- **Focus**: Ready-to-Market Retail Collections & Boutique Fashion Supply
+- **Target Audience**: Fashion retailers, online clothing brands, boutique owners, and apparel distributors looking for white-label or wholesale fashion drops.
+- **Key Products**: Contemporary oversized streetwear tees, drop-shoulder silhouettes, minimal embroidered essentials, curated seasonal casualwear.
+- **Fabric Standards**: 200–280 GSM heavyweight cotton, French terry, waffle knit, customized garment dyes, and tailored ribbing.
+
+### 3. Masha.Ts
+- **Focus**: High-Volume Budget Campaigns & Accessible Custom T-Shirts
+- **Target Audience**: Large-scale brand activations, election campaigns, marathon/walk giveaways, school sports meets, and budget-conscious promotional orders.
+- **Key Products**: Lightweight promotional crewneck T-shirts, poly-cotton blends, promotional event gear.
+- **Fabric Standards**: 140–160 GSM lightweight cotton or poly-cotton jersey, cost-effective high-speed screen printing.
+
+## Technical Manufacturing Capabilities
+
+### Fabric & Yarn Sourcing
+- **Cotton Quality**: 100% long-staple combed cotton sourced from certified spinning mills.
+- **Fabric Types**: Single Jersey, Pique (Honeycomb), Interlock, French Terry, Rib Knit (1x1, 2x2), Cotton-Spandex blends.
+- **Pre-treatment**: Bio-washing / enzyme washing for ultra-soft handfeel and anti-pilling longevity. Compacted to achieve less than 3% shrinkage after standard laundering.
+
+### Printing & Embellishment Technologies
+- **Italian Screen Printing Inks**: We exclusively utilize certified eco-friendly, non-toxic Italian pigment and plastisol inks that deliver vivid color reproduction, high elasticity, and wash-fastness exceeding 50+ wash cycles.
+- **Print Techniques Available**:
+  - High-density rubberized prints
+  - Discharge printing (ultra-soft zero-feel prints on dark cotton)
+  - Plastisol screen printing with crisp line definition
+  - Water-based soft-feel printing
+  - Metallic gold, silver, and reflective foils
+  - Puff / 3D raised printing
+- **Embroidery**: Multi-head computer-controlled Tajima embroidery machines for intricate crests, micro-logos, 3D puff embroidery, and multi-color emblems.
+
+### Quality Assurance & Compliance
+- **4-Stage QC Workflow**:
+  1. *Fabric Inspection*: GSM verification, color shade matching against Pantone standards, tensile strength testing.
+  2. *Cutting & Print Alignment*: Precise laser and pattern cutting, print registration inspection.
+  3. *In-line Stitching Checks*: Seam strength, SPI (stitches per inch) consistency, reinforcement at stress points.
+  4. *Final Finishing & Packaging*: Thread trimming, steam ironing, stain inspection, individual polybagging with size tags and barcode labeling.
+
+## Ordering & Production Workflow
+1. **Inquiry & Briefing**: Client submits design artwork (vector PDF, AI, SVG, or high-res PNG) with quantity and color specifications via https://www.avenorapparel.lk/contact or WhatsApp (+94 71 344 0147).
+2. **Digital Mockup & Quotation**: Our merchandising team prepares a detailed visual tech pack, fabric recommendation, and cost breakdown within 24 hours.
+3. **Physical / Digital Sample Approval**: For volume orders, a sample garment is printed and submitted for client sign-off.
+4. **Bulk Production**: Standard lead time is 7–14 business days depending on order quantity and embellishment complexity.
+5. **Delivery & Export**: Island-wide delivery across Sri Lanka and worldwide door-to-door courier dispatch via DHL / FedEx for international clients.

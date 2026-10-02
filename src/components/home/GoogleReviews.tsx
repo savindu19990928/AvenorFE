@@ -6,23 +6,27 @@ import { fetchReviews } from '../../utils/api';
 import type { Review } from '../../types/api';
 import { publishableValue } from '../../utils/values';
 
-function Stars({ rating }: {rating: number;}) {
+function Stars({ rating }: { rating: number }) {
+  const rounded = Math.round(rating);
   return (
-    <span className="flex gap-0.5" aria-label={`${rating} out of 5 stars`}>
-      {Array.from({ length: 5 }).map((_, index) =>
-      <StarIcon
-        key={index}
-        className={[
-        'h-4 w-4',
-        index < Math.round(rating) ?
-        'fill-gold-500 text-gold-500' :
-        'text-navy-200'].
-        join(' ')}
-        aria-hidden="true" />
-
-      )}
-    </span>);
-
+    <span
+      className="flex items-center gap-0.5"
+      role="img"
+      aria-label={`${rating} out of 5 stars`}
+    >
+      {Array.from({ length: 5 }).map((_, index) => (
+        <StarIcon
+          key={index}
+          className={[
+            'h-4 w-4',
+            index < rounded ? 'fill-gold-500 text-gold-500' : 'text-navy-200'
+          ].join(' ')}
+          aria-hidden="true"
+        />
+      ))}
+      <span className="sr-only">{rating} out of 5 stars</span>
+    </span>
+  );
 }
 
 export function GoogleReviews() {

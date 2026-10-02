@@ -4,7 +4,13 @@
 User-agent: *
 Allow: /
 
-# Explicitly allow Google crawlers full access to pages, images, brand logos, and favicons
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /ai-catalog.json
+Allow: /.well-known/ai-catalog.json
+Allow: /.well-known/ard.json
+
+# Explicitly allow Google crawlers full access to pages, images, brand logos, favicons, and AI manifests
 User-agent: Googlebot
 Allow: /
 Allow: /sitemap.xml
@@ -12,6 +18,7 @@ Allow: /sitemap-root.xml
 Allow: /favicon.ico
 Allow: /favicon-48x48.png
 Allow: /favicon-96x96.png
+Allow: /favicon-144x144.png
 Allow: /favicon-192x192.png
 Allow: /favicon-512x512.png
 Allow: /apple-touch-icon.png
@@ -19,18 +26,38 @@ Allow: /site.webmanifest
 Allow: /logo.png
 Allow: /logo1.png
 Allow: /og-image.png
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /ai-catalog.json
 
 User-agent: Googlebot-Image
 Allow: /
 Allow: /favicon.ico
 Allow: /favicon-48x48.png
 Allow: /favicon-96x96.png
+Allow: /favicon-144x144.png
 Allow: /favicon-192x192.png
 Allow: /favicon-512x512.png
 Allow: /apple-touch-icon.png
 Allow: /logo.png
 Allow: /logo1.png
 Allow: /og-image.png
+
+# AI Agent & Autonomous Crawlers (LLMs, Agentic Discovery & Search)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 User-agent: Bingbot
 Allow: /

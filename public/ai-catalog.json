@@ -1,0 +1,65 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Avenor Apparel (PVT) LTD",
+    "identifier": "urn:air:avenorapparel.lk:host:main",
+    "documentationUrl": "https://www.avenorapparel.lk/llms.txt",
+    "logoUrl": "https://www.avenorapparel.lk/favicon-512x512.png"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:avenorapparel.lk:catalog:custom-apparel",
+      "displayName": "Avenor Custom Apparel Manufacturing",
+      "type": "text/markdown",
+      "url": "https://www.avenorapparel.lk/llms.txt",
+      "description": "Avenor Apparel garment manufacturing services: promotional clothing, custom T-shirts, and ready-to-market fashion collections across Zevora Custom, Gemora Clothing, and Masha.Ts.",
+      "tags": [
+        "apparel",
+        "garment-manufacturing",
+        "custom-t-shirts",
+        "promotional-clothing",
+        "sri-lanka"
+      ],
+      "capabilities": [
+        "GarmentManufacturing",
+        "CustomTShirtPrinting",
+        "Embroidery",
+        "BulkApparelExport"
+      ],
+      "representativeQueries": [
+        "Custom T-shirt manufacturer in Sri Lanka",
+        "Promotional apparel and corporate uniform manufacturing quotes",
+        "Bulk garment manufacturing and export facility"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-10-02T00:00:00Z"
+    },
+    {
+      "identifier": "urn:air:avenorapparel.lk:spec:full-guide",
+      "displayName": "Avenor Apparel Full Specifications and Brand Guide",
+      "type": "text/markdown",
+      "url": "https://www.avenorapparel.lk/llms-full.txt",
+      "description": "Comprehensive product catalog, fabric GSM specifications, Italian screen printing ink details, quality control standards, and brand portfolios.",
+      "tags": [
+        "specifications",
+        "fabric-gsm",
+        "screen-printing",
+        "italian-inks",
+        "quality-control"
+      ],
+      "capabilities": [
+        "FabricSpecifications",
+        "PrintTechniques",
+        "QualityAssurance",
+        "BrandGuidelines"
+      ],
+      "representativeQueries": [
+        "Avenor Apparel fabric GSM specifications and yarn quality",
+        "Screen printing Italian inks and durability standards Sri Lanka",
+        "Zevora Custom Gemora and Masha Ts brand collections catalog"
+      ],
+      "version": "1.0.0",
+      "updatedAt": "2026-10-02T00:00:00Z"
+    }
+  ]
+}

@@ -101,11 +101,11 @@ export function SEO() {
     updateMeta('property', 'og:url', canonical);
     updateMeta('property', 'og:image', `${baseUrl}/og-image.png`);
     updateMeta('property', 'og:image:secure_url', `${baseUrl}/og-image.png`);
-    updateMeta('property', 'og:logo', `${baseUrl}/logo.png`);
+    updateMeta('property', 'og:logo', `${baseUrl}/favicon-512x512.png`);
 
-    // Update Brand / Logo Microdata signals
-    updateMeta('itemprop', 'logo', `${baseUrl}/logo.png`);
-    updateMeta('itemprop', 'image', `${baseUrl}/logo.png`);
+    // Update Brand / Logo Microdata signals (#071430 Background Badge)
+    updateMeta('itemprop', 'logo', `${baseUrl}/favicon-512x512.png`);
+    updateMeta('itemprop', 'image', `${baseUrl}/favicon-512x512.png`);
 
     // Update Twitter Cards
     updateMeta('name', 'twitter:title', meta.title);

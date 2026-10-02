@@ -1,0 +1,25 @@
+# Avenor Apparel (PVT) LTD
+
+> Premier Sri Lankan garment manufacturer specializing in promotional clothing, custom T-shirts, and ready-to-market retail fashion collections across Zevora Custom, Gemora Clothing, and Masha.Ts.
+
+Avenor Apparel (PVT) LTD is a trusted apparel manufacturing company based in Wadduwa, Sri Lanka. We produce high-grade combed cotton apparel, custom screen-printed and embroidered garments, and wholesale fashion lines for businesses, schools, organizations, and global export markets.
+
+## Main Pages
+- [Home](https://www.avenorapparel.lk/): Company overview, garment manufacturing highlights, brand showcase, and verified customer testimonials.
+- [About Us](https://www.avenorapparel.lk/about): Company background, Wadduwa manufacturing facility, high-grade combed cotton yarn sourcing, Italian eco-friendly screen printing inks, strict QC standards, and executive leadership.
+- [Our Brands](https://www.avenorapparel.lk/brands): Complete portfolio of our three distinct brands — Zevora Custom, Gemora Clothing, and Masha.Ts.
+- [Production Gallery](https://www.avenorapparel.lk/gallery): Visual showcase of factory floor production runs, screen printing precision, embroidery samples, and finished apparel.
+- [Contact Us](https://www.avenorapparel.lk/contact): Custom quote inquiry form, direct WhatsApp contact (+94 71 344 0147), email (hello@avenorapparel.lk), and physical factory address.
+
+## Specialized Brands
+- [Zevora Custom](https://www.avenorapparel.lk/brands): Premium promotional apparel, corporate uniforms, and customized T-shirts for businesses, clubs, organizations, and brand activations.
+- [Gemora Clothing](https://www.avenorapparel.lk/brands): Ready-to-market retail fashion collections and wholesale supply for boutiques, clothing retailers, and distributors.
+- [Masha.Ts](https://www.avenorapparel.lk/brands): Cost-effective custom T-shirts and promotional clothing engineered for high-volume marketing campaigns and accessible bulk orders.
+
+## Machine-Readable Resources
+- [ai-catalog.json](https://www.avenorapparel.lk/ai-catalog.json): Agentic Resource Discovery (ARD) capability manifest for autonomous AI agents.
+- [site.webmanifest](https://www.avenorapparel.lk/site.webmanifest): Progressive Web App manifest and branding icons.
+- [sitemap.xml](https://www.avenorapparel.lk/sitemap.xml): Search engine XML sitemap indexing all canonical URLs.
+
+## Optional
+- [Full Knowledge Base](https://www.avenorapparel.lk/llms-full.txt): Comprehensive technical specifications, fabric GSM options, Italian printing ink details, quality control workflows, and ordering process.
