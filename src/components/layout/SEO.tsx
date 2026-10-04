@@ -111,6 +111,31 @@ export function SEO() {
     updateMeta('name', 'twitter:title', meta.title);
     updateMeta('name', 'twitter:description', meta.description);
     updateMeta('name', 'twitter:image', `${baseUrl}/og-image.png`);
+
+    // Update Freshness Signals for Crawlers
+    const todayIso = new Date().toISOString().split('T')[0];
+    const nowIso = new Date().toISOString();
+    updateMeta('name', 'revised', todayIso);
+    updateMeta('property', 'og:updated_time', nowIso);
+
+    // Update WebPage JSON-LD Schema dateModified
+    try {
+      const scripts = document.querySelectorAll('script[type="application/ld+json"]');
+      scripts.forEach((script) => {
+        if (script.textContent && script.textContent.includes('"WebPage"')) {
+          const data = JSON.parse(script.textContent);
+          if (data['@type'] === 'WebPage') {
+            data.url = canonical;
+            data.name = meta.title;
+            data.description = meta.description;
+            data.dateModified = nowIso;
+            script.textContent = JSON.stringify(data, null, 2);
+          }
+        }
+      });
+    } catch {
+      // Ignore JSON parse errors if any
+    }
   }, [pathname]);
 
   return null;

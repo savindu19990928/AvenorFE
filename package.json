@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "npx vite",
-    "build": "npx vite build",
+    "build": "npx vite build && node scripts/generate-seo.js",
+    "generate:seo": "node scripts/generate-seo.js",
+    "ping:search": "node scripts/notify-search-engines.js",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
     "preview": "npx vite preview"
   },

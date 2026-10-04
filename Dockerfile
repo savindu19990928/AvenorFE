@@ -17,6 +17,7 @@ WORKDIR /app
 ENV NODE_ENV=production
 
 COPY --from=builder /app/dist ./dist
+COPY --from=builder /app/dist/serve.json ./serve.json
 
 RUN npm install -g serve
 

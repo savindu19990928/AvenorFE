@@ -66,3 +66,4 @@ Allow: /
 Sitemap: https://www.avenorapparel.lk/sitemap.xml
 Sitemap: https://avenorapparel.lk/sitemap.xml
 Sitemap: https://avenorapparel.lk/sitemap-root.xml
+Sitemap: https://www.avenorapparel.lk/feed.xml

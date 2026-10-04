@@ -10,7 +10,7 @@
   <!-- Home Page / Main Page -->
   <url>
     <loc>https://avenorapparel.lk/</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-10-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -35,11 +35,11 @@
     </image:image>
   </url>
 
-  <!-- About Page -->
+  <!-- ABOUT Page -->
   <url>
     <loc>https://avenorapparel.lk/about</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.avenorapparel.lk/logo.png</image:loc>
@@ -53,11 +53,11 @@
     </image:image>
   </url>
 
-  <!-- Brands Page -->
+  <!-- BRANDS Page -->
   <url>
     <loc>https://avenorapparel.lk/brands</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.avenorapparel.lk/logo.png</image:loc>
@@ -86,10 +86,10 @@
     </image:image>
   </url>
 
-  <!-- Gallery Page -->
+  <!-- GALLERY Page -->
   <url>
     <loc>https://avenorapparel.lk/gallery</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-10-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -119,11 +119,11 @@
     </image:image>
   </url>
 
-  <!-- Contact Us Page -->
+  <!-- CONTACT Page -->
   <url>
     <loc>https://avenorapparel.lk/contact</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.avenorapparel.lk/logo.png</image:loc>
@@ -131,4 +131,5 @@
       <image:caption>Contact Avenor Apparel (PVT) LTD for custom manufacturing quotes</image:caption>
     </image:image>
   </url>
+
 </urlset>

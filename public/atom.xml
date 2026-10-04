@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Avenor Apparel (PVT) LTD</title>
+  <subtitle>Premier Sri Lankan garment manufacturer for promotional apparel, custom T-shirts and retail collections</subtitle>
+  <link href="https://www.avenorapparel.lk/" />
+  <link href="https://www.avenorapparel.lk/atom.xml" rel="self" />
+  <id>https://www.avenorapparel.lk/</id>
+  <updated>2026-10-04T16:18:43.466Z</updated>
+
+  <entry>
+    <title>Avenor Apparel (PVT) LTD — Promotional Apparel, Custom T-Shirts &amp; Retail Collections</title>
+    <link href="https://www.avenorapparel.lk/" />
+    <id>https://www.avenorapparel.lk/</id>
+    <updated>2026-10-04T16:18:43.466Z</updated>
+    <summary>Avenor Apparel (PVT) LTD is a premier Sri Lankan garment manufacturer specializing in promotional clothing, custom T-shirts, and ready-to-market retail fashion collections through Zevora Custom, Gemora Clothing, and Masha.Ts.</summary>
+  </entry>
+  <entry>
+    <title>About Us — Avenor Apparel (PVT) LTD | Garment Manufacturer Sri Lanka</title>
+    <link href="https://www.avenorapparel.lk/about" />
+    <id>https://www.avenorapparel.lk/about</id>
+    <updated>2026-10-04T16:18:43.466Z</updated>
+    <summary>Learn about Avenor Apparel (PVT) LTD: our garment manufacturing facilities, quality cotton yarns, Italian printing inks, strict QC, and leadership team in Wadduwa, Sri Lanka.</summary>
+  </entry>
+  <entry>
+    <title>Our Brands — Zevora Custom, Gemora Clothing &amp; Masha.Ts | Avenor Apparel</title>
+    <link href="https://www.avenorapparel.lk/brands" />
+    <id>https://www.avenorapparel.lk/brands</id>
+    <updated>2026-10-04T16:18:43.466Z</updated>
+    <summary>Explore our three specialized apparel brands: Zevora Custom for premium promotional T-shirts, Masha.Ts for high-volume budget campaigns, and Gemora Clothing for retail fashion collections.</summary>
+  </entry>
+  <entry>
+    <title>Production Gallery — Finished Garments &amp; Factory Floor | Avenor Apparel</title>
+    <link href="https://www.avenorapparel.lk/gallery" />
+    <id>https://www.avenorapparel.lk/gallery</id>
+    <updated>2026-10-04T16:18:43.466Z</updated>
+    <summary>View real production runs, screen printing samples, embroidery work, and finished custom T-shirts crafted at our Sri Lankan apparel manufacturing facility.</summary>
+  </entry>
+  <entry>
+    <title>Contact Us — Request a Custom Apparel Quote | Avenor Apparel (PVT) LTD</title>
+    <link href="https://www.avenorapparel.lk/contact" />
+    <id>https://www.avenorapparel.lk/contact</id>
+    <updated>2026-10-04T16:18:43.466Z</updated>
+    <summary>Get in touch with Avenor Apparel for custom T-shirt manufacturing quotes, promotional orders, and retail wholesale inquiries. Response within 1 business day.</summary>
+  </entry>
+</feed>
