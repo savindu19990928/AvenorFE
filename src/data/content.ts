@@ -246,13 +246,13 @@ export const capabilities = [
  * The WhatsApp link is generated from `whatsappNumber` (digits only,
  * including country code).
  */
-const whatsappNumber = '94713440147';
+const whatsappNumber = '94744158156';
 
 export const contactDetails = {
   companyName: 'Avenor Apparel (PVT) LTD',
   email: 'hello@avenorapparel.lk',
-  phone: '+94 71 344 0147',
-  phoneHref: 'tel:+94713440147',
+  phone: '+94 74 415 8156',
+  phoneHref: 'tel:+94744158156',
   whatsappNumber,
   whatsappHref: `https://wa.me/${whatsappNumber}`,
   address: '16D Centre Road, Wadduwa, Sri Lanka',
